@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My orders — Zero Sugar</title>
+  <meta name="description" content="Zero Sugar by Ketonista makes low-carb, keto, sugar-free and gluten-free food and drinks in Cairo: high-protein skinny subs, hot chocolates, iced lattes and…">
+  <meta name="theme-color" content="#D6336C">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Black+Han+Sans&family=Cairo:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer blocking="render" src="assets/store.js"></script>
+  <script defer blocking="render" src="assets/app.js"></script>
+  <script defer src="assets/store-media.js"></script>
+<style>@view-transition { navigation: auto; }</style>
+</head>
+<body data-page="account" data-account="orders">
+<div id="site-header"></div>
+<main>
+<div data-account-main>
+  <div class="acct__title"><h1>My orders</h1></div>
+
+<div class="seg seg--lg" data-order-tabs><button type="button" class="is-active" data-f="all">All</button><button type="button" data-f="active">Active</button><button type="button" data-f="delivered">Delivered</button><button type="button" data-f="cancelled">Cancelled</button></div>
+<div class="panel panel--list"><div data-orders-list></div></div>
+
+</div>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>
