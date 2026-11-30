@@ -659,7 +659,7 @@
   // Abu Auf–style "All products" mega menu: categories on the left, the hovered
   // category's products + a promo tile on the right.
   function megaHTML() {
-    var side = CATEGORIES.map(function (c, i) { return '<button type="button" class="mega__cat' + (i ? "" : " is-active") + '" data-mega-cat="' + c.slug + '">' + icon(c.icon, "i-18") + "<span>" + c.name + "</span>" + icon("right", "i-16") + "</button>"; }).join("");
+    var side = CATEGORIES.map(function (c, i) { return '<button type="button" class="mega__cat' + (i ? "" : " is-active") + '" data-mega-cat="' + c.slug + '">' + "<span>" + c.name + "</span>" + icon("right", "i-16") + "</button>"; }).join("");
     var panes = CATEGORIES.map(function (c, i) {
       var items = PRODUCTS.filter(function (p) { return p.cat === c.slug; }), subs = c.subs || [];
       // No sub-categories: list the category's products instead, so the pane is never empty
@@ -671,7 +671,7 @@
         '<a class="mega__promo" href="shop.html?cat=' + c.slug + '">' + (c.img ? '<div class="ph ph--photo" data-obm="1"><img src="' + esc(c.img) + '" alt="" loading="lazy" decoding="async" class="is-loaded"></div>' : ph(false, { cls: "ph--dark", ar: "3 / 4" })) +
         "<span><small>Shop the range</small><b>" + c.name + " " + icon("arrow", "i-16") + "</b></span></a></div></div>";
     }).join("");
-    return '<div class="mega" data-mega><button type="button" class="mega__btn" data-mega-toggle aria-expanded="false">' + icon("menu", "i-18") + "All products" + icon("down", "i-16") + "</button>" +
+    return '<div class="mega" data-mega><button type="button" class="mega__btn" data-mega-toggle aria-expanded="false">' + icon("grid", "i-18") + "All products" + icon("down", "i-16") + "</button>" +
       '<div class="mega__panel"><div class="mega__side">' + side + '<a class="mega__all" href="shop.html">View all products' + icon("arrow", "i-16") + "</a></div>" + panes + "</div></div>";
   }
   // Header over hero: the page measures the header so the hero can slide under it,

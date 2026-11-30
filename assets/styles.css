@@ -4500,6 +4500,9 @@ html body .crumbs > :has(+ [data-crumb-cat][hidden]) { display: none; }
 /* the list column never grows wider than the page because of the chip row */
 html body .shop > div { min-width: 0; }
 html body .toolbar { min-width: 0; max-width: 100%; }
+/* "All products" in the nav carries a small grid icon; the category list inside is text only */
+html body .header__nav .mega__btn > .i:first-child { display: inline-grid !important; width: 16px; height: 16px; margin-right: 3px; }
+html body .mega .mega__cat { padding-left: 14px; }
 
 /* ---------------- Zero Sugar: price colour (OrderBase Generator) ---------------- */
 .price:not(.price--sale), .pcard__amt, .pdp__price, .line__price, .mega__item b { color: var(--price); }
