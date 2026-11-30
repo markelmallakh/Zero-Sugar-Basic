@@ -284,6 +284,7 @@
     moon: '<path class="t" d="M19.75 14.25A7.75 7.75 0 0 1 9.75 4.25a8 8 0 1 0 10 10z"/><path d="M19.75 14.25A7.75 7.75 0 0 1 9.75 4.25a8 8 0 1 0 10 10z"/>',
     arrow: '<path d="M4.75 12h14.5M13.75 6.5 19.25 12l-5.5 5.5"/>',
     filter: '<path d="M4 7h16M7 12h10M10 17h4"/>',
+    sort: '<path d="M7.5 5v14M7.5 19l-3.25-3.25M7.5 19l3.25-3.25M16.5 19V5M16.5 5l-3.25 3.25M16.5 5l3.25 3.25"/>',
     eye: '<circle class="t" cx="12" cy="12" r="3"/><path d="M2.75 12S6.25 5.75 12 5.75 21.25 12 21.25 12 17.75 18.25 12 18.25 2.75 12 2.75 12z"/><circle cx="12" cy="12" r="3"/>',
     image: '<path class="t" d="m3.5 17 5-5 4.25 4.25 2.5-2.5 5.25 5.25H5.5a2 2 0 0 1-2-2z"/><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="15.25" cy="9" r="1.5"/><path d="m3.5 17 5-5 4.25 4.25M12.75 16.25l2.5-2.5 5.25 5.25"/>',
     basket: '<g transform="translate(.5 1.2) scale(.058)"><path fill="currentColor" stroke="none" d="M368.813 227.556C364.537 261.171 356.735 296.823 343.769 342.188C338.38 357.995 322.932 369.405 306.373 370.004H90.4033C73.6901 369.405 58.2603 357.978 52.8545 342.188C39.9044 296.836 32.1034 261.187 27.8096 227.556C29.0583 227.693 30.2903 227.795 31.5391 227.812C86.8803 228.753 142.594 229.215 198.329 229.215C254.047 229.215 309.777 228.736 365.101 227.812C366.332 227.795 367.582 227.693 368.813 227.556ZM338.364 293.896C335.987 293.331 333.608 294.803 333.044 297.181L325.141 330.606C323.96 335.601 321.292 340.46 317.392 344.634C315.732 346.413 315.835 349.201 317.614 350.878C318.47 351.665 319.547 352.059 320.625 352.059C321.805 352.059 323.003 351.597 323.858 350.656C328.802 345.353 332.207 339.126 333.746 332.643L341.666 299.216C342.23 296.855 340.759 294.46 338.364 293.896ZM104.636 245.979C103.661 245.98 102.686 246.065 101.729 246.219C92.1147 247.741 85.0149 256.619 85.9043 266.011C88.1793 289.996 91.9774 314.081 97.2461 337.586C99.0937 345.78 106.757 351.733 115.499 351.733C116.474 351.733 117.449 351.648 118.407 351.494C128.004 349.972 135.103 341.093 134.23 331.702C131.955 307.717 128.158 283.631 122.89 260.127C121.059 251.933 113.377 245.979 104.636 245.979ZM198.328 245.124C188.595 245.124 180.195 252.788 179.596 262.196C178.073 286.23 178.073 310.626 179.596 334.661C180.194 344.087 188.594 351.733 198.328 351.733C208.044 351.733 216.443 344.069 217.042 334.661C218.564 310.61 218.564 286.231 217.042 262.196C216.46 252.788 208.061 245.124 198.328 245.124ZM292.022 245.979C283.281 245.979 275.617 251.915 273.77 260.126C268.501 283.63 264.686 307.718 262.428 331.702C261.556 341.076 268.655 349.955 278.252 351.478C279.21 351.631 280.185 351.717 281.16 351.717C289.902 351.717 297.583 345.763 299.413 337.569C304.665 314.083 308.479 289.994 310.754 266.011C311.643 256.619 304.544 247.741 294.931 246.219C293.973 246.065 292.998 245.979 292.022 245.979ZM138.795 139.32C178.349 139.081 218.361 139.081 257.86 139.32C265.062 150.747 272.47 162.089 280.15 173.396C284.821 180.136 292.758 184.157 301.414 184.174C306.05 184.174 310.583 182.976 314.5 180.718C326.03 174.063 330.906 159.078 325.329 147.274C324.149 144.811 322.934 142.364 321.736 139.918C336.174 140.089 350.665 140.295 364.966 140.552C378.822 140.809 393.055 150.798 394.834 161.541C397.263 176.184 397.262 183.336 394.833 197.979C393.054 208.722 378.821 218.73 364.965 218.986C254.387 220.851 142.25 220.851 31.6904 218.986C17.8341 218.713 3.60173 208.722 1.82227 197.979C-0.606888 183.336 -0.606874 176.185 1.82227 161.542C3.60114 150.799 17.8338 140.791 31.6904 140.552C46.0256 140.312 60.5321 140.107 74.9189 139.919C73.7215 142.382 72.507 144.845 71.3096 147.309C65.75 159.061 70.6084 174.063 82.1553 180.718C86.0726 182.976 90.5892 184.174 95.2422 184.174C103.881 184.174 111.853 180.137 116.54 173.362C124.204 162.072 131.61 150.73 138.795 139.32ZM22.6943 194.335C20.7274 192.915 17.9561 193.36 16.5361 195.327C15.0992 197.294 15.5611 200.065 17.5283 201.485C24.85 206.788 33.9332 209.936 42.418 210.073C65.3042 210.45 88.4861 210.758 111.375 210.997H111.427C113.856 210.997 115.821 209.047 115.821 206.635C115.855 204.189 113.905 202.187 111.459 202.17C88.6077 201.93 65.427 201.64 42.5723 201.246C35.8492 201.127 28.5963 198.612 22.6943 194.335ZM220.158 0.0195312C225.906 0.0195312 231.141 2.61984 234.151 6.96484C265.696 53.4074 292.914 100.573 317.376 151.088C320.951 158.666 317.616 168.742 310.089 173.087C307.506 174.575 304.511 175.362 301.415 175.362C295.667 175.362 290.433 172.745 287.422 168.417C255.895 121.939 228.66 74.7917 204.215 24.2939C200.622 16.716 203.958 6.64003 211.485 2.29492C214.069 0.806714 217.062 0.0195859 220.158 0.0195312ZM176.499 0C179.596 0 182.589 0.787199 185.172 2.27539C192.699 6.62054 196.018 16.696 192.46 24.2402C167.997 74.773 140.763 121.934 109.253 168.363C106.242 172.743 100.991 175.343 95.2432 175.343C92.1466 175.343 89.1524 174.556 86.5693 173.067C79.0424 168.722 75.7065 158.647 79.2646 151.12C103.745 100.57 130.979 53.4089 162.489 6.97949C165.5 2.60018 170.751 1.33384e-05 176.499 0Z"/></g>',
@@ -446,6 +447,13 @@
     if (!el) return;
     if (openEl && openEl !== el) openEl.classList.remove("is-open");
     openEl = el;
+    if (key === "menu") {
+      // the sheet hangs from the bottom edge of the header, wherever the header is right now
+      var hd = $(".header"); if (hd) el.style.setProperty("--msheet-top", Math.max(0, Math.round(hd.getBoundingClientRect().bottom)) + "px");
+      el.scrollTop = 0;
+    }
+    document.body.classList.toggle("menu-open", key === "menu");
+    $$("[data-menu-toggle]").forEach(function (t) { t.setAttribute("aria-expanded", key === "menu" ? "true" : "false"); t.setAttribute("aria-label", key === "menu" ? "Close menu" : "Open menu"); });
     el.classList.add("is-open");
     $(".backdrop").classList.add("is-open");
     document.body.classList.add("no-scroll");
@@ -453,9 +461,48 @@
     if (f && key === "search") setTimeout(function () { f.focus(); }, 60);
     el.dispatchEvent(new CustomEvent("overlay:open"));
   }
+  function isPhone() { return window.matchMedia && matchMedia("(max-width: 767px)").matches; }
+  // Fill the shared bottom sheet and open it. `ready(body, sheet)` wires up whatever was put inside.
+  function openSheet(title, html, ready) {
+    var sh = $('[data-overlay="sheet"]'); if (!sh) return;
+    $("[data-sheet-title]", sh).textContent = title;
+    var body = $("[data-sheet-body]", sh);
+    body.innerHTML = html;
+    openOverlay("sheet");
+    if (ready) ready(body, sh);
+  }
+  // Phones: drag a sheet down by its handle or title to dismiss it; keep sheets above the on-screen keyboard
+  function initSheets() {
+    var drag = null;
+    document.addEventListener("touchstart", function (e) {
+      if (!isPhone()) return;
+      var grip = e.target.closest(".modal .sheet-handle, .modal .modal__head");
+      var m = grip && grip.closest(".modal.is-open");
+      if (!m || e.target.closest("button, a, input, select, textarea")) return;
+      drag = { m: m, y: e.touches[0].clientY, dy: 0 };
+      m.style.transition = "none";
+    }, { passive: true });
+    document.addEventListener("touchmove", function (e) {
+      if (!drag) return;
+      drag.dy = Math.max(0, e.touches[0].clientY - drag.y);
+      drag.m.style.transform = "translateY(" + drag.dy + "px)";
+    }, { passive: true });
+    document.addEventListener("touchend", function () {
+      if (!drag) return;
+      var d = drag; drag = null;
+      d.m.style.transition = ""; d.m.style.transform = "";
+      if (d.dy > 90) closeOverlay();
+    });
+    if (window.visualViewport) {
+      var vv = window.visualViewport, setKb = function () { document.documentElement.style.setProperty("--kb", Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)) + "px"); };
+      vv.addEventListener("resize", setKb); vv.addEventListener("scroll", setKb);
+    }
+  }
   function closeOverlay() {
     if (openEl) openEl.classList.remove("is-open");
     openEl = null;
+    document.body.classList.remove("menu-open");
+    $$("[data-menu-toggle]").forEach(function (t) { t.setAttribute("aria-expanded", "false"); t.setAttribute("aria-label", "Open menu"); });
     var b = $(".backdrop");
     if (b) b.classList.remove("is-open");
     document.body.classList.remove("no-scroll");
@@ -590,11 +637,12 @@
       '<div class="quickmenu__panel"><p class="quickmenu__title">Quick links</p>' + INFO_NAV.map(function (n) { return '<a href="' + n[0] + '">' + n[1] + icon("right", "i-16") + "</a>"; }).join("") +
       '<hr><a href="my-account-orders.html">Track my order' + icon("right", "i-16") + '</a><a href="my-account.html">My account' + icon("right", "i-16") + "</a></div></div>";
     mount.outerHTML =
-      '<div class="topbar"><div class="container topbar__inner"><p class="topbar__promo">' + CONFIG.announcement + "</p>" +
+      '<div class="topbar"><div class="container topbar__inner"><p class="topbar__promo"><span>' + CONFIG.announcement + '</span><span aria-hidden="true">' + CONFIG.announcement + "</span></p>" +
       '<a class="topbar__flash" href="shop.html?cat=meals">' + icon("bolt", "i-16") + "<b>Flash sale</b><span>Up to 40% off · ends in</span>" + '<span class="countdown" data-countdown></span><u>Shop now</u></a>' +
       '<nav class="topbar__links" aria-label="Information">' + info + "</nav></div></div>" +
       '<header class="header"><div class="container header__bar">' +
-      '<button class="icon-btn hamburger" data-open="menu" aria-label="Open menu">' + icon("menu") + "</button>" +
+      '<button type="button" class="icon-btn hamburger mtoggle" data-menu-toggle aria-label="Open menu" aria-expanded="false" aria-controls="msheet">' +
+      '<svg class="mtoggle__svg" viewBox="0 0 24 24" aria-hidden="true"><path class="mtoggle__l mtoggle__l--1" d="M4 12h16"/><path class="mtoggle__l mtoggle__l--2" d="M4 12h16"/></svg></button>' +
       logoHTML() + locMenu +
       '<nav class="hdr-inline" aria-label="Shop categories">' + cats + "</nav>" +
       '<div class="header__actions">' +
@@ -637,11 +685,19 @@
     addEventListener("scroll", sync, { passive: true }); addEventListener("resize", sync); sync();
     renderCart();
   }
+  // Every page: mark the header once the page has scrolled (phones tuck the location row away), close the menu when leaving phone widths
+  function initHeaderScroll() {
+    var hdr = $(".header:not(.header--minimal)"); if (!hdr) return;
+    var on = false;
+    function sync() { var s = scrollY > (on ? 12 : 56); if (s !== on) { on = s; hdr.classList.toggle("is-scrolled", on); } }
+    addEventListener("scroll", sync, { passive: true }); sync();
+    addEventListener("resize", function () { if (innerWidth > 1023 && document.body.classList.contains("menu-open")) closeOverlay(); });
+  }
   function initHeaderOverlay() {
     var hdr = $(".header"); if (!hdr || document.body.dataset.page !== "home") return;
     var root = document.documentElement;
     function measure() { root.style.setProperty("--hdr-real", hdr.offsetHeight + "px"); }
-    function onScroll() { hdr.classList.toggle("is-solid", scrollY > 24 || !!$(".header [data-locmenu].is-open, .header [data-mega].is-open, .header [data-quickmenu].is-open")); }
+    function onScroll() { hdr.classList.toggle("is-solid", scrollY > 24 || document.body.classList.contains("menu-open") || !!$(".header [data-locmenu].is-open, .header [data-mega].is-open, .header [data-quickmenu].is-open")); }
     measure(); onScroll();
     addEventListener("resize", measure);
     addEventListener("scroll", onScroll, { passive: true });
@@ -716,10 +772,12 @@
     var vis = function (el) { return el && el.tagName !== "STYLE" && el.tagName !== "SCRIPT" && getComputedStyle(el).display !== "none"; };
     var painted = function (el) { var c = getComputedStyle(el).backgroundColor; return c && c !== "rgba(0, 0, 0, 0)" && c !== "transparent" ? c : ""; };
     var lastVisible = function (el) { var k = el.lastElementChild; while (k && !vis(k)) k = k.previousElementSibling; return k; };
+    // only full-width blocks count: a card at the end of the page must not lend its colour to the wave
+    var full = function (el) { return el.getBoundingClientRect().width >= document.documentElement.clientWidth - 2; };
     var bg = painted(main), el = lastVisible(main), depth = 0;
-    while (el && depth++ < 4) {
+    while (el && depth++ < 4 && full(el)) {
       bg = painted(el) || bg;
-      if (el.tagName === "SECTION" || el.tagName === "FOOTER") break;
+      if (el.tagName === "SECTION" || el.tagName === "FOOTER" || el.classList.contains("container")) break;
       el = lastVisible(el);
     }
     wave.parentElement.style.setProperty("--wave-bg", bg || getComputedStyle(document.body).backgroundColor);
@@ -756,10 +814,19 @@
       '<aside class="drawer" data-overlay="cart" aria-label="Cart"><div class="drawer__head"><h3>Your cart <span class="muted" data-cart-items-label></span></h3><a href="cart.html" class="link drawer__head-link">View cart</a><button class="icon-btn" data-close aria-label="Close">' + icon("close") + '</button></div>' +
       '<div class="drawer__body" data-cart-drawer></div><div class="drawer__foot" data-cart-foot></div></aside>' +
       // Mobile menu
-      '<aside class="drawer drawer--left" data-overlay="menu" aria-label="Menu"><div class="drawer__head">' + logoHTML() + '<button class="icon-btn" data-close aria-label="Close">' + icon("close") + '</button></div><div class="drawer__body"><nav class="mobile-nav">' +
-      '<p class="mobile-nav__title">Shop</p>' + catNav().map(function (n) { return '<a href="' + n[0] + '">' + n[1] + icon("right", "i-16") + "</a>"; }).join("") +
-      '<p class="mobile-nav__title">Information</p>' + INFO_NAV.map(function (n) { return '<a href="' + n[0] + '">' + n[1] + icon("right", "i-16") + "</a>"; }).join("") +
-      '</nav><div class="stack" style="margin-top:24px"><a class="btn btn--primary btn--block" href="login.html">Log in</a><a class="btn btn--secondary btn--block" href="register.html">Create account</a></div></div></aside>' +
+      '<aside class="msheet" id="msheet" data-overlay="menu" aria-label="Menu"><div class="msheet__inner">' +
+      '<div class="msheet__quick" data-mi style="--i:0">' +
+      '<button type="button" data-open="search">' + icon("search") + "<span>Search</span></button>" +
+      '<a href="my-account.html">' + icon("user") + "<span>Account</span></a>" +
+      '<a href="my-account-favorites.html">' + icon("heart") + '<span>Favourites</span><span class="badge-count" data-fav-count></span></a>' +
+      "</div>" +
+      '<button type="button" class="msheet__loc" data-open="location" data-mi style="--i:1">' + icon("truck", "i-20") + '<span class="msheet__loctext"><small>Deliver to</small><b><span data-loc-street>Street 9</span> <span data-loc-place>| New Cairo, Cairo</span></b></span>' + icon("right", "i-16") + "</button>" +
+      '<nav class="msheet__nav" aria-label="Shop"><ul class="msheet__cats">' +
+      catNav().map(function (n, k) { return '<li data-mi style="--i:' + (k + 2) + '"><a href="' + n[0] + '">' + n[1] + icon("arrow", "i-18") + "</a></li>"; }).join("") + "</ul>" +
+      '<ul class="msheet__pages">' + INFO_NAV.concat([["my-account-orders.html", "Track my order"]]).map(function (n, k) { return '<li data-mi style="--i:' + (k + 13) + '"><a href="' + n[0] + '">' + n[1] + "</a></li>"; }).join("") + "</ul></nav>" +
+      '<div class="msheet__auth" data-mi style="--i:19"><a class="btn btn--primary btn--block btn--lg" href="login.html">Log in</a><a class="btn btn--secondary btn--block btn--lg" href="register.html">Create account</a></div>' +
+      '<a class="msheet__lang" href="#" data-lang-switch lang="ar" dir="rtl" hreflang="ar" data-mi style="--i:20" aria-label="Switch to Arabic">العربية</a>' +
+      "</div></aside>" +
       // Search
       '<div class="modal search-modal" data-overlay="search" role="dialog" aria-label="Search"><div class="search-box">' + icon("search") + '<input type="search" placeholder="Search products…" data-search-input aria-label="Search products" /><button class="icon-btn" data-close aria-label="Close">' + icon("close") + '</button></div><div class="search-results" data-search-results></div></div>' +
       // Location: bottom sheet on phones (the desktop picker is the header dropdown)
@@ -774,6 +841,9 @@
       "<p>We deliver from the branch nearest to you, and stock differs by branch. Share your location once and we’ll pick your area automatically.</p>" +
       '<button type="button" class="btn btn--primary btn--block btn--lg" data-wc-allow>Allow location</button>' +
       '<button type="button" class="wc__skip" data-wc-skip>I’ll choose my area</button></div></div>' +
+      // Shared bottom sheet: sort options, promo code, order note… (phones)
+      '<div class="modal modal--sheet asheet" data-overlay="sheet" role="dialog" aria-modal="true" aria-labelledby="asheet-title"><span class="sheet-handle" aria-hidden="true"></span>' +
+      '<div class="modal__head"><h3 id="asheet-title" data-sheet-title></h3><button type="button" class="icon-btn" data-close aria-label="Close">' + icon("close") + '</button></div><div class="modal__body" data-sheet-body></div></div>' +
       '<div class="toast-wrap" aria-live="polite"></div>'
     );
   }
@@ -808,6 +878,10 @@
 
   function initShell() {
     document.addEventListener("click", function (e) {
+      var mt = e.target.closest("[data-menu-toggle]");
+      if (mt) { e.preventDefault(); if (document.body.classList.contains("menu-open")) closeOverlay(); else openOverlay("menu"); return; }
+      var ml = e.target.closest(".msheet [data-lang-switch]");
+      if (ml) { e.preventDefault(); toast("Arabic version is coming soon"); return; }
       var o = e.target.closest("[data-open]");
       if (o) { e.preventDefault(); openOverlay(o.dataset.open); return; }
       if (e.target.closest("[data-close]")) { closeOverlay(); }
@@ -1342,6 +1416,14 @@
     var prev = $("[data-prev]", root), next = $("[data-next]", root);
     if (prev) prev.addEventListener("click", function () { go(idx - 1); });
     if (next) next.addEventListener("click", function () { go(idx + 1); });
+    // Touch: swipe left / right to change slide (vertical scrolling is left alone)
+    var sx = null, sy = 0;
+    root.addEventListener("touchstart", function (e) { if (e.target.closest("a.btn, button, input")) { sx = null; return; } sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+    root.addEventListener("touchend", function (e) {
+      if (sx === null) return;
+      var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
+      if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.4) go(idx + (dx < 0 ? 1 : -1));
+    }, { passive: true });
     if (track) groups.forEach(function (g, k) { g[0].addEventListener("click", function (e) { if (k !== idx) { e.preventDefault(); go(k); } }); });
     root.addEventListener("mouseenter", function () { root.classList.add("is-paused"); clearInterval(timer); });
     root.addEventListener("mouseleave", function () { root.classList.remove("is-paused"); restart(); });
@@ -1540,6 +1622,9 @@
     cards.forEach(function (c, i) { c.addEventListener("click", function () { var o = +c.dataset.o; if (o) { go(o); restart(); } }); });
     var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
     function restart() { clearInterval(timer); if (!reduce) timer = setInterval(function () { go(1); }, 6000); }
+    var tx = null;
+    wrap.addEventListener("touchstart", function (e) { tx = e.touches[0].clientX; clearInterval(timer); }, { passive: true });
+    wrap.addEventListener("touchend", function (e) { if (tx === null) return; var dx = e.changedTouches[0].clientX - tx; tx = null; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); restart(); }, { passive: true });
     wrap.addEventListener("mouseenter", function () { clearInterval(timer); });
     wrap.addEventListener("mouseleave", restart);
     window.addEventListener("resize", place);
@@ -1628,9 +1713,9 @@
       if (crumb) crumb.innerHTML = on.length === 1 ? '<a href="shop.html?cat=' + cat + '">' + catName(cat) + '</a>' + icon("right") + esc(SUBS.filter(function (x) { return x.slug === on[0]; })[0].name) : catName(cat);
       var u = new URL(location.href); if (on.length === 1) u.searchParams.set("sub", on[0]); else u.searchParams.delete("sub"); history.replaceState(null, "", u);
     }
+    var tick = '<span class="chip__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5.5 12.5 4.25 4.25L18.5 8"/></svg></span>';
     if (chips && subMode) {
       chips.classList.add("tabs--subs");
-      var tick = '<span class="chip__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5.5 12.5 4.25 4.25L18.5 8"/></svg></span>';
       chips.innerHTML = '<button type="button" class="chip" data-sub-chip="">' + tick + "All " + esc(catName(cat).toLowerCase()) + "</button>" + SUBS.map(function (x) { return '<button type="button" class="chip" data-sub-chip="' + x.slug + '">' + tick + esc(x.name) + "<small>" + x.n + "</small></button>"; }).join("");
       chips.addEventListener("click", function (e) {
         var b = e.target.closest("[data-sub-chip]"); if (!b) return;
@@ -1640,7 +1725,32 @@
         apply(); counts();
       });
     } else if (chips && cat) { chips.innerHTML = ""; chips.hidden = true; }
-    else if (chips) chips.innerHTML = '<a class="chip' + (!cat ? " is-active" : "") + '" href="shop.html">All</a>' + CATEGORIES.map(function (c) { return '<a class="chip' + (c.slug === cat ? " is-active" : "") + '" href="shop.html?cat=' + c.slug + '">' + c.name + "</a>"; }).join("");
+    else if (chips) {
+      // All products: category chips are toggles, several can be on at once; "All" clears them
+      chips.classList.add("tabs--subs");
+      chips.innerHTML = '<button type="button" class="chip" data-cat-chip="">' + tick + "All</button>" + CATEGORIES.map(function (c) { return '<button type="button" class="chip" data-cat-chip="' + c.slug + '">' + tick + c.name + "</button>"; }).join("");
+      chips.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-cat-chip]"); if (!b) return;
+        var v = b.dataset.catChip;
+        $$("input", catBox).forEach(function (i) { if (!v) i.checked = false; else if (i.value === v) i.checked = !i.checked; });
+        apply(); counts();
+      });
+    }
+    function paintCatChips() {
+      if (!chips || subMode || cat) return;
+      var on = $$("input:checked", catBox).map(function (i) { return i.value; });
+      $$("[data-cat-chip]", chips).forEach(function (b) { var v = b.dataset.catChip; var act = v ? on.indexOf(v) > -1 : !on.length; b.classList.toggle("is-active", act); b.setAttribute("aria-pressed", act); });
+      if (title) title.textContent = on.length === 1 ? catName(on[0]) : "All products";
+    }
+    // The chip row scrolls sideways when it does not fit; a soft fade marks the side that has more
+    function clipChips() {
+      if (!chips || chips.hidden) return;
+      var more = chips.scrollWidth - chips.clientWidth;
+      chips.classList.toggle("is-clip-end", more - chips.scrollLeft > 4);
+      chips.classList.toggle("is-clip-start", chips.scrollLeft > 4);
+    }
+    if (chips) { chips.addEventListener("scroll", clipChips, { passive: true }); addEventListener("resize", clipChips); setTimeout(clipChips, 60); }
+    var tbar = $(".toolbar"); if (tbar) tbar.classList.toggle("toolbar--chips", !!chips && !chips.hidden);
     function apply() {
       var subs = $$("input[data-sub]:checked", catBox).map(function (i) { return i.value; });
       var cats = subMode ? [cat] : $$("input:checked", catBox).map(function (i) { return i.value; });
@@ -1686,7 +1796,7 @@
       $$(".filter-btn[data-filters-toggle] [data-fcount]").forEach(function (el) { el.remove(); });
       var nAll = nCat + nPrice + nSale - (cat && !subMode && nCat ? 1 : 0);
       $$(".toolbar [data-filters-toggle]").forEach(function (b) { if (nAll > 0) b.insertAdjacentHTML("beforeend", '<span class="fcount" data-fcount>' + nAll + "</span>"); });
-      paintChips(); paintSubChips();
+      paintChips(); paintSubChips(); paintCatChips(); clipChips();
     }
     // Quick chips (chips style): drive the same inputs as the sidebar
     var qf = $("[data-quickfilters]");
@@ -1722,6 +1832,22 @@
     $(".filters").addEventListener("input", counts);
     $(".filters").addEventListener("input", apply);
     sort.addEventListener("change", apply);
+    // Phones: the sort select becomes a small button that opens a bottom sheet of options
+    var sortNow = $("[data-sort-now]"), sortOpen = $("[data-sort-open]");
+    function sortLabel() { if (sortNow) sortNow.textContent = sort.options[sort.selectedIndex].text; }
+    sort.addEventListener("change", sortLabel); sortLabel();
+    if (sortOpen) sortOpen.addEventListener("click", function () {
+      openSheet("Sort by", '<div class="sheet-opts" role="radiogroup">' + Array.prototype.map.call(sort.options, function (o) {
+        return '<button type="button" class="sheet-opt' + (o.value === sort.value ? " is-active" : "") + '" role="radio" aria-checked="' + (o.value === sort.value) + '" data-v="' + esc(o.value) + '"><span>' + esc(o.text) + "</span>" + icon("check", "i-20") + "</button>";
+      }).join("") + "</div>", function (body) {
+        body.onclick = function (e) {
+          var b = e.target.closest("[data-v]"); if (!b) return;
+          $$(".sheet-opt", body).forEach(function (x) { x.classList.toggle("is-active", x === b); });
+          sort.value = b.dataset.v; sort.dispatchEvent(new Event("change"));
+          setTimeout(closeOverlay, 180);
+        };
+      });
+    });
     $("[data-clear-filters]").addEventListener("click", function () { $$(".filters input").forEach(function (i) { if (i.type === "checkbox") i.checked = !subMode && i.value === cat; else i.value = ""; }); apply(); counts(); });
     $$("[data-filters-toggle]").forEach(function (b) { b.addEventListener("click", function () { $(".filters").classList.toggle("is-open"); $(".backdrop").classList.toggle("is-open"); }); });
     $(".backdrop").addEventListener("click", function () { $(".filters").classList.remove("is-open"); });
@@ -2145,6 +2271,26 @@
       pMsg.hidden = false; pMsg.className = "promo__msg text-success"; pMsg.textContent = "Code applied — you save " + money(state.totals.discount) + ".";
       var r = pBtn.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top);
     }
+    // Phones: tapping the promo box opens a bottom sheet with the field, instead of typing inline in the summary
+    var promoDirect = false;
+    promo.addEventListener("click", function (e) {
+      if (promoDirect || !isPhone() || state.promo) return;
+      e.preventDefault(); e.stopImmediatePropagation(); pInput.blur();
+      openSheet("Promo code", '<p class="muted sheet-lead">Enter your code and we’ll take it off your total.</p>' +
+        '<div class="promo__box sheet-field">' + icon("tag", "i-20") + '<input class="input" placeholder="e.g. WELCOME10" data-ps-input autocapitalize="characters" autocomplete="off" autocorrect="off" aria-label="Promo code"></div>' +
+        '<p class="promo__msg text-error" data-ps-msg hidden></p>' +
+        '<button type="button" class="btn btn--primary btn--lg btn--block" data-ps-apply>Apply code</button>', function (body) {
+        var inp = $("[data-ps-input]", body), msg = $("[data-ps-msg]", body);
+        var go = function () {
+          pInput.value = inp.value; promoDirect = true; pBtn.click(); promoDirect = false;
+          if (state.promo) { closeOverlay(); toast(pMsg.textContent); }
+          else { msg.hidden = false; msg.innerHTML = pMsg.innerHTML; var bx = $(".sheet-field", body); bx.classList.remove("shake"); void bx.offsetWidth; bx.classList.add("shake"); }
+        };
+        $("[data-ps-apply]", body).addEventListener("click", go);
+        inp.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); go(); } });
+        setTimeout(function () { inp.focus(); }, 260);
+      });
+    }, true);
     pBtn.addEventListener("click", applyPromo);
     pInput.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); applyPromo(); } });
 
@@ -2154,6 +2300,18 @@
       note.innerHTML = noteText ? '<div class="note-card">' + icon("note", "i-18") + "<p>" + esc(noteText) + '</p><button type="button" class="link" style="font-size:13px" data-note-edit>Edit</button><button type="button" class="icon-btn" style="width:28px;height:28px" data-note-remove aria-label="Remove note">' + icon("close", "i-16") + "</button></div>"
         : '<button type="button" class="link row" style="gap:6px;font-size:14px" data-note-add>' + icon("plus", "i-16") + "Add an order note</button>";
     }
+    // Phones: the note is written in a bottom sheet
+    note.addEventListener("click", function (e) {
+      if (!isPhone() || !(e.target.closest("[data-note-add]") || e.target.closest("[data-note-edit]"))) return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      openSheet("Order note", '<p class="muted sheet-lead">Anything we should know about this order?</p>' +
+        '<textarea class="textarea sheet-textarea" rows="4" maxlength="250" placeholder="e.g. Ring the bell twice." data-ns-input>' + esc(noteText) + "</textarea>" +
+        '<button type="button" class="btn btn--primary btn--lg btn--block" data-ns-save>Save note</button>', function (body) {
+        var ta = $("[data-ns-input]", body);
+        $("[data-ns-save]", body).addEventListener("click", function () { noteText = ta.value.trim(); paintNote(); closeOverlay(); });
+        setTimeout(function () { ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); }, 260);
+      });
+    }, true);
     note.addEventListener("click", function (e) {
       if (e.target.closest("[data-note-add]") || e.target.closest("[data-note-edit]")) {
         note.innerHTML = '<textarea class="textarea" maxlength="250" placeholder="Anything we should know? e.g. Ring the bell twice." data-note-input>' + esc(noteText) + '</textarea><div class="row" style="margin-top:8px;justify-content:flex-end"><button type="button" class="btn btn--secondary btn--sm" data-note-cancel>Cancel</button><button type="button" class="btn btn--ink btn--sm" data-note-save>Save note</button></div>';
@@ -2967,12 +3125,12 @@
 
     // 3D scroll: the products turn and lift as the hero scrolls away; the ribbons run around them,
     // drifting on their own and speeding along with the scroll
-    var ribPaths = { a: $("#abRibA", root), b: $("#abRibB", root) };
-    var ribLen = { a: ribPaths.a.getTotalLength(), b: ribPaths.b.getTotalLength() };
+    var ribPaths = { a: $("#abRibA", root), b: $("#abRibB", root) }, hasRib = !!(ribPaths.a && ribPaths.b);
+    var ribLen = hasRib ? { a: ribPaths.a.getTotalLength(), b: ribPaths.b.getTotalLength() } : { a: 1, b: 1 };
     var ribEls = { a: $$('[data-ab-rib="a"]', root), b: $$('[data-ab-rib="b"]', root) };
     // Seamless loop: repeat the phrase a whole number of times to cover the loop, then stretch it to exactly
     // two loop lengths, so sliding the offset by one loop length lands on identical text (no seam, no overlap)
-    ["a", "b"].forEach(function (k) {
+    (hasRib ? ["a", "b"] : []).forEach(function (k) {
       var probe = ribEls[k][0];
       probe.textContent = ribUnits[k];
       var w = probe.getComputedTextLength() || 1, n = Math.max(1, Math.round(ribLen[k] / w));
@@ -2988,11 +3146,12 @@
     var loop = function (now) {
       if (visible) {
         var r = hero.getBoundingClientRect(), p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height)));
-        var ry = -22 + p * 64 + mx * 10, rx = 6 - p * 14 - my * 8, rz = -6 + p * 14;
-        prod.style.transform = "translate3d(0," + (p * -90).toFixed(1) + "px,0) rotateX(" + rx.toFixed(2) + "deg) rotateY(" + ry.toFixed(2) + "deg) rotateZ(" + rz.toFixed(2) + "deg) scale(" + (1 - p * .12).toFixed(3) + ")";
-        prod2.style.transform = "translate3d(0," + (p * -40).toFixed(1) + "px,0) rotateX(" + (4 + p * 10 + my * 6).toFixed(2) + "deg) rotateY(" + (18 - p * 50 + mx * 8).toFixed(2) + "deg) rotateZ(" + (8 - p * 12).toFixed(2) + "deg)";
+        // products stay upright: a gentle lift with the scroll and a small drift with the pointer, no tilt
+        prod.style.transform = "translate3d(" + (mx * 10).toFixed(1) + "px," + (p * -70 + my * 6).toFixed(1) + "px,0)";
+        prod2.style.transform = "translate3d(" + (mx * -8).toFixed(1) + "px," + (p * -34 + my * -5).toFixed(1) + "px,0)";
         shadow.style.transform = "translateX(-50%) scale(" + (1 - p * .35).toFixed(3) + ")";
         shadow.style.opacity = (0.55 - p * .35).toFixed(2);
+        if (!hasRib) { requestAnimationFrame(loop); return; }
         var secs = (now - t0) / 1000, sy = scrollY;
         var oa = -((secs * 28 + sy * 0.9) % ribLen.a), ob = -(ribLen.b - ((secs * 22 + sy * 0.7) % ribLen.b));
         ribEls.a.forEach(function (el) { el.setAttribute("startOffset", oa.toFixed(1)); });
@@ -3073,6 +3232,8 @@
     payMarks();
     if ($("[data-ab-pop]")) aboutPop();
     matchFooterWave(); setTimeout(matchFooterWave, 300);
+    initHeaderScroll();
+    initSheets();
     // Contact page: photo (project.pageImages.contact, else the first non-artwork banner) drifting inside its frame
     var cHero = $("[data-contact-hero]");
     if (cHero) {

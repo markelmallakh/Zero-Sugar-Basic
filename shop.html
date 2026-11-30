@@ -22,7 +22,6 @@
 <div class="container page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span data-i="right"></span><a href="shop.html">Shop</a><span data-i="right" ></span><span data-crumb-cat hidden></span></nav>
   <h1 data-shop-title>All products</h1>
-  <div class="tabs" data-cat-chips style="margin-top:18px"></div>
 </div>
 <section class="section--tight">
   <div class="container shop">
@@ -36,9 +35,11 @@
     <div>
       <div class="quickfilters" data-quickfilters></div>
       <div class="toolbar">
+        <div class="tabs" data-cat-chips></div>
         <span class="muted" data-shop-count></span>
         <div class="row">
           <button class="btn btn--secondary btn--sm filter-btn" data-filters-toggle><span data-i="filter" class="i-16"></span>Filters</button>
+          <button type="button" class="sort-btn" data-sort-open aria-haspopup="dialog"><span class="sort-btn__label">Sort: <b data-sort-now>Featured</b></span><span class="sort-btn__ico"><span data-i="sort" class="i-20"></span></span></button>
           <select class="select" data-sort aria-label="Sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select>
         </div>
       </div>
