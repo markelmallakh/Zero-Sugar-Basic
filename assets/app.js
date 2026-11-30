@@ -671,7 +671,7 @@
         '<a class="mega__promo" href="shop.html?cat=' + c.slug + '">' + (c.img ? '<div class="ph ph--photo" data-obm="1"><img src="' + esc(c.img) + '" alt="" loading="lazy" decoding="async" class="is-loaded"></div>' : ph(false, { cls: "ph--dark", ar: "3 / 4" })) +
         "<span><small>Shop the range</small><b>" + c.name + " " + icon("arrow", "i-16") + "</b></span></a></div></div>";
     }).join("");
-    return '<div class="mega" data-mega><button type="button" class="mega__btn" data-mega-toggle aria-expanded="false">' + icon("grid", "i-18") + "All products" + icon("down", "i-16") + "</button>" +
+    return '<div class="mega" data-mega><button type="button" class="mega__btn" data-mega-toggle aria-expanded="false">' + '<span class="i i-18 mega__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg></span>' + "All products" + icon("down", "i-16") + "</button>" +
       '<div class="mega__panel"><div class="mega__side">' + side + '<a class="mega__all" href="shop.html">View all products' + icon("arrow", "i-16") + "</a></div>" + panes + "</div></div>";
   }
   // Header over hero: the page measures the header so the hero can slide under it,

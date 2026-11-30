@@ -4504,6 +4504,54 @@ html body .toolbar { min-width: 0; max-width: 100%; }
 html body .header__nav .mega__btn > .i:first-child { display: inline-grid !important; width: 16px; height: 16px; margin-right: 3px; }
 html body .mega .mega__cat { padding-left: 14px; }
 
+/* =====================================================================
+   MEGA MENU · the panel spans the page container, edge to edge with the
+   content below it, and nothing inside can spill past its edge.
+   ===================================================================== */
+@media (min-width: 1024px) {
+  html body .header__nav .container.nav { position: relative; }
+  html body .header__nav .mega { position: static !important; }
+  html body .header__nav .mega__panel { left: var(--gutter, 24px) !important; right: var(--gutter, 24px) !important; top: 100% !important; width: auto !important; transform: none !important; grid-template-columns: 240px minmax(0, 1fr); min-height: 0; border-radius: 0 0 18px 18px; text-align: left; }
+  html body .mega .mega__side { padding: 12px; gap: 2px; }
+  html body .mega .mega__cat { min-height: 40px; padding: 0 12px; font-size: 14px; }
+  html body .mega .mega__all { min-height: 40px; padding: 0 12px; margin-top: 6px; font-size: 14px; border-top: 1px solid var(--line); border-radius: 0; padding-top: 10px; height: auto; }
+  html body .mega .mega__pane { min-width: 0; padding: 22px 28px 26px; }
+  html body .mega .mega__pane.is-active { gap: 18px; }
+  html body .mega .mega__head { gap: 16px; align-items: end; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+  html body .mega .mega__head > span { min-width: 0; gap: 2px; }
+  html body .mega .mega__head .link { flex: none; white-space: nowrap; font-size: 13.5px; font-weight: 600; color: var(--brand-text, var(--brand)) !important; }
+  html body .mega .mega__body { grid-template-columns: minmax(0, 1fr) 240px; gap: 28px; align-items: start; }
+  html body .mega .mega__subs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; }
+  /* links start on the same left edge as the pane title */
+  html body .mega .mega__sub { min-width: 0; min-height: 46px; padding: 0 2px 0 0; border-radius: 0; background: none !important; }
+  html body .mega .mega__sub > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  html body .mega .mega__sub .i { flex: none; }
+  html body .mega .mega__sub:hover { color: var(--brand-text, var(--brand)); border-bottom-color: currentColor; }
+  html body .mega .mega__sub:hover .i { color: inherit; }
+  html body .mega .mega__promo { min-height: 0; aspect-ratio: 4 / 5; width: 100%; }
+}
+@media (min-width: 1024px) and (max-width: 1239px) {
+  html body .mega .mega__subs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html body .header__nav .mega__panel { grid-template-columns: 220px minmax(0, 1fr); }
+  html body .mega .mega__body { grid-template-columns: minmax(0, 1fr) 210px; gap: 24px; }
+}
+/* mega menu: sub-categories are one list, one under the other; the photo takes the rest of the pane */
+@media (min-width: 1024px) {
+  html body .mega .mega__body { grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 32px; align-items: stretch; }
+  html body .mega .mega__subs { grid-template-columns: minmax(0, 1fr); gap: 0; align-content: start; }
+  html body .mega .mega__promo { aspect-ratio: auto; min-height: 280px; height: 100%; }
+}
+@media (min-width: 1024px) and (max-width: 1239px) {
+  html body .mega .mega__body { grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 24px; }
+  html body .mega .mega__subs { grid-template-columns: minmax(0, 1fr); }
+}
+html body .header__nav .mega__btn { white-space: nowrap; }
+html body .header__nav .mega__btn > .mega__ico:first-child { flex: none; display: inline-flex !important; width: 16px; height: 16px; }
+html body .header__nav .mega__btn > .mega__ico svg { display: block; width: 16px; height: 16px; flex: none; }
+@media (min-width: 1024px) and (max-width: 1239px) {
+  html body .header__nav .nav > a, html body .header__nav .navdrop__link, html body .header__nav .mega__btn { padding: 0 8px !important; font-size: 13.5px !important; }
+}
+
 /* ---------------- Zero Sugar: price colour (OrderBase Generator) ---------------- */
 .price:not(.price--sale), .pcard__amt, .pdp__price, .line__price, .mega__item b { color: var(--price); }
 :root[data-theme="dark"] { --price: color-mix(in srgb, #1E3A78 45%, #fff); }
