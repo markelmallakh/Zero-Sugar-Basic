@@ -11,10 +11,10 @@
  * (remove `initThemePanel()` from app.js). Nothing else changes.
  */
 (function () {
-  var KEY = "ob-theme-zero-sugar";
+  var KEY = "ob-theme-basic";
 
   var PRESETS = {
-    brand:      { label: "Zero Sugar", brand: "#D6336C", accent: "#6EC6C1" },
+    brand:      { label: "Basic", brand: "#D6336C", accent: "#1E3A78" },
     ink:        { label: "Ink & Amber", brand: "#1C1917", accent: "#B45309" },
     teal:       { label: "Teal",       brand: "#0F9B8E", accent: "#E76F51" },
     rose:       { label: "Rose",       brand: "#D22760", accent: "#2A9D8F" },
@@ -25,15 +25,15 @@
     midnight:   { label: "Midnight",   brand: "#111827", accent: "#C9A227" }
   };
 
-  // Zero Sugar — theme "Boutique" (OrderBase Generator)
-  var DEFAULT = {"preset": "brand", "brand": "#D6336C", "accent": "#6EC6C1", "mode": "light", "radius": "soft", "fontEn": "blackhan", "fontAr": "cairo", "fontEyebrow": "caveat", "nav": "centered", "hero": "pop", "card": "minimal", "filters": "drawer", "cats": "tiles", "about": "pop", "nutrition": "table", "dots": "numbers", "flash": "off", "overlay": "on", "stickers": "on", "claims": "on", "panel": "on", "floaties": "off", "promos": "off", "features": "off", "story": "on", "brandicons": "on"};
+  // Basic — neutral free template: no brand colours, fonts, stickers or customise panel
+  var DEFAULT = {"preset": "brand", "brand": "#D6336C", "accent": "#1E3A78", "mode": "light", "radius": "soft", "fontEn": "inter", "fontAr": "plex", "fontEyebrow": "body", "nav": "classic", "hero": "split", "card": "classic", "filters": "sidebar", "cats": "grid", "about": "basic", "nutrition": "label", "dots": "pill", "flash": "off", "overlay": "off", "stickers": "off", "claims": "off", "panel": "off", "floaties": "off", "promos": "off", "features": "on", "story": "off", "brandicons": "off"};
   var LAYOUTS = {
     nav:     [["classic", "Classic"], ["mega", "All-products menu"], ["inline", "Inline categories"], ["centered", "Centered logo"]],
     hero:    [["full", "Full width"], ["peek", "Center + peek"], ["product", "3D product"], ["split", "Banner + 2 side"], ["stacked", "Full + 2 below"], ["pop", "Brand pop"]],
     card:    [["classic", "Classic"], ["boxed", "Boxed button"], ["hover", "Hover bar"], ["minimal", "Minimal"]],
     filters: [["sidebar", "Sidebar"], ["top", "Top bar"], ["drawer", "Drawer"], ["chips", "Quick chips"]],
     cats:    [["circles", "Circles"], ["grid", "Card grid"], ["slider", "Compact slider"], ["tiles", "Tiles"]],
-    about:   [["story", "Story"], ["split", "Alternating"], ["timeline", "Timeline"], ["magazine", "Magazine"], ["pop", "Pop (stickers + 3D)"]],
+    about:   [["basic", "Basic"], ["story", "Story"], ["split", "Alternating"], ["timeline", "Timeline"], ["magazine", "Magazine"], ["pop", "Pop (stickers + 3D)"]],
     nutrition: [["label", "Classic label"], ["cards", "Macro cards"], ["bars", "Daily-value bars"], ["table", "Per 100 g table"]],
     dots:    [["pill", "Progress pill"], ["numbers", "Numbered chips"], ["story", "Story bars"]]
   };
@@ -44,6 +44,7 @@
   // character (it sits right after the English font in each stack, so mixed text just works).
   // q = the Google Fonts css2 query; the page loads exactly the pair in use.
   var FONTS_EN = {
+    inter:     { label: "Inter", display: "Inter", body: "Inter", weight: "600", q: "family=Inter:wght@400;500;600;700" },
     opensans:  { label: "Open Sans", display: "Open Sans", body: "Open Sans", weight: "700", q: "family=Open+Sans:wght@400;500;600;700;800" },
     fraunces: { label: "Fraunces + Figtree", display: "Fraunces", body: "Figtree", serif: true, weight: "560", q: "family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400..700" },
     playfair:  { label: "Playfair Display + Inter", display: "Playfair Display", body: "Inter", serif: true, weight: "600", q: "family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700" },

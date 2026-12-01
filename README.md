@@ -1,4 +1,4 @@
-# Zero Sugar — OrderBase storefront
+# Zero Sugar — OrderBase storefront (Basic template)
 
 Guilt-free treats, zero sugar.
 
@@ -12,20 +12,26 @@ Generated with **OrderBase Generator** from the OrderBase storefront template. P
 node serve.js          # → http://127.0.0.1:8899  (any static server works)
 ```
 
-Start at `index.html`, or open `pages.html` for a map of every page.
+Start at `index.html`, or open `pages.html` for a map## Design: Basic (free template)
 
-## Brand
+This is the neutral version of the store: same pages, catalogue and flows as the
+custom Zero Sugar build, with a plain look that fits any brand.
 
-| Token | Value | Used for |
-|---|---|---|
-| Primary (`--brand`) | `#D6336C` | Buttons, links, focus, highlights |
-| Secondary (`--accent`) | `#6EC6C1` | Badges, ratings, decoration |
-| Text (`--ink`) | `#1D1B26` | Body text and headings |
-| Price (`--price`) | `#1E3A78` | Prices on cards, product page, cart |
+| Token | Value |
+|---|---|
+| Primary (`--brand`) | `#111111` (buttons, links, focus) |
+| Accent (`--accent`) | `#6B7280` |
+| Fonts | Inter, with IBM Plex Sans Arabic for Arabic |
+| Radius | soft (6 / 10 / 16px) |
 
-Theme **Boutique** — `nav: centered` · `hero: pop` · `card: minimal` · `filters: drawer` · `cats: tiles` · `about: pop` · `nutrition: table` · `dots: numbers` · `flash: off` · `overlay: on` · `stickers: on` · `claims: on` · `panel: on` · `floaties: off` · `promos: off` · `features: off` · `story: on` · `brandicons: on` · mode `light`.
-Fonts: English `Black Han Sans + Outfit` · Arabic `Cairo` · eyebrow `Caveat (handwritten)`.
-Change any of these in the `DEFAULT` block of `assets/theme.js`.
+Layout: classic nav, stacked hero, classic product cards, sidebar filters, category grid.
+Off: stickers, claims marquee, scroll story, floating decorations, brand icon kit and the Customize panel.
+
+- Theme defaults: `DEFAULT` block in `assets/theme.js`
+- Neutral overrides: the **BASIC LAYER** at the end of `assets/styles.css`
+- Plain footer: `renderFooter()` in `assets/app.js`
+
+sets/theme.js`.
 
 ## Project structure
 

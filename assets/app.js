@@ -251,6 +251,11 @@
     left: '<path d="M14 6.5 8.5 12l5.5 5.5"/>',
     down: '<path d="m6.5 10 5.5 5.5 5.5-5.5"/>',
     plus: '<path d="M12 5.5v13M5.5 12h13"/>',
+    "line-truck": '<path d="M2.75 6.75h11v9.5h-11z"/><path d="M13.75 10h4l3.5 3.5v2.75h-7.5"/><circle cx="7" cy="17.75" r="1.75"/><circle cx="17.25" cy="17.75" r="1.75"/>',
+    "line-store": '<path d="M4 9.5 5.5 4.75h13L20 9.5z"/><path d="M5 9.5v10h14v-10"/><path d="M10 19.5v-5h4v5"/>',
+    "line-points": '<ellipse cx="12" cy="7" rx="7" ry="2.75"/><path d="M5 7v5c0 1.5 3.1 2.75 7 2.75s7-1.25 7-2.75V7"/><path d="M5 12v5c0 1.5 3.1 2.75 7 2.75s7-1.25 7-2.75v-5"/>',
+    "line-pin": '<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.25"/>',
+    "line-return": '<path d="M9 14.5 4.5 10 9 5.5"/><path d="M4.5 10h10a4.75 4.75 0 0 1 0 9.5H11"/>',
     minus: '<path d="M5.5 12h13"/>',
     homeSolid: '<path fill="currentColor" stroke="none" fill-rule="evenodd" d="M11.05 3.3a1.5 1.5 0 0 1 1.9 0l7.6 6.2a.9.9 0 0 1-1.13 1.4l-.42-.34v8.69a1.75 1.75 0 0 1-1.75 1.75H14.5v-5.25a1 1 0 0 0-1-1h-3a1 1 0 0 0-1 1V21H6.75A1.75 1.75 0 0 1 5 19.25v-8.69l-.42.34a.9.9 0 0 1-1.13-1.4z"/>',
     briefcase: '<path fill="currentColor" stroke="none" fill-rule="evenodd" d="M9.5 3.5h5a2 2 0 0 1 2 2V7h2.75A2.25 2.25 0 0 1 21.5 9.25v2.6a1.2 1.2 0 0 1-.82 1.14l-6.68 2.2V14.5a.75.75 0 0 0-.75-.75h-2.5a.75.75 0 0 0-.75.75v.69l-6.68-2.2a1.2 1.2 0 0 1-.82-1.14v-2.6A2.25 2.25 0 0 1 4.75 7H7.5V5.5a2 2 0 0 1 2-2zm0 1.75a.25.25 0 0 0-.25.25V7h5.5V5.5a.25.25 0 0 0-.25-.25zM2.5 14.95l7.5 2.45v.35c0 .41.34.75.75.75h2.5c.41 0 .75-.34.75-.75v-.35l7.5-2.45v3.8a2.25 2.25 0 0 1-2.25 2.25H4.75A2.25 2.25 0 0 1 2.5 18.75z"/>',
@@ -262,7 +267,7 @@
     calendar: '<path class="t" d="M4 9.5h16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2z"/><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 9.5h16M8.5 3.5v3M15.5 3.5v3M8 13.5h2M14 13.5h2M8 16.75h2"/>',
     card: '<path class="t" d="M3 10h18V7.5a2.5 2.5 0 0 0-2.5-2.5h-13A2.5 2.5 0 0 0 3 7.5z"/><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M6.5 15h3.5"/>',
     cash: '<circle class="t" cx="12" cy="12" r="2.75"/><rect x="2.75" y="6" width="18.5" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.75"/><path d="M6 10v4M18 10v4"/>',
-    wallet: '<g stroke="#1B2F6E" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"><path fill="#FCEBD9" d="M5.3 8.7 4.95 7.35c-.2-.85.25-1.6 1.05-1.9l8.7-3.15c.85-.3 1.7.15 1.9 1l.55 2.2"/><path fill="#F7913A" d="M6.4 8.7c.4-.65 1.05-1.05 1.8-1.25l8.7-2.35c.95-.25 1.85.45 1.85 1.45v2.15"/><rect fill="#75C3C5" x="3" y="8.7" width="16.6" height="11.8" rx="2.6"/><path fill="#FCEBD9" d="M14.5 12.35h6.25c.8 0 1.45.65 1.45 1.45v2.2c0 .8-.65 1.45-1.45 1.45H14.5a2.55 2.55 0 0 1 0-5.1z"/></g><circle fill="#E0094F" stroke="none" cx="15.15" cy="14.9" r="1.1"/>',
+    wallet: '<g stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path fill="none" d="M5.3 8.7 4.95 7.35c-.2-.85.25-1.6 1.05-1.9l8.7-3.15c.85-.3 1.7.15 1.9 1l.55 2.2"/><path fill="none" d="M6.4 8.7c.4-.65 1.05-1.05 1.8-1.25l8.7-2.35c.95-.25 1.85.45 1.85 1.45v2.15"/><rect fill="none" x="3" y="8.7" width="16.6" height="11.8" rx="2.6"/><path fill="none" d="M14.5 12.35h6.25c.8 0 1.45.65 1.45 1.45v2.2c0 .8-.65 1.45-1.45 1.45H14.5a2.55 2.55 0 0 1 0-5.1z"/></g><circle fill="none" stroke="none" cx="15.15" cy="14.9" r="1.1"/>',
     gift: '<rect class="t" x="3.75" y="8" width="16.5" height="4" rx="1.25"/><rect x="3.75" y="8" width="16.5" height="4" rx="1.25"/><path d="M5.25 12v6.75a1.5 1.5 0 0 0 1.5 1.5h10.5a1.5 1.5 0 0 0 1.5-1.5V12M12 8v12.25M12 8c-1.4-2.9-4.75-3.4-4.75-1.4S10.1 8 12 8zm0 0c1.4-2.9 4.75-3.4 4.75-1.4S13.9 8 12 8z"/>',
     tag: '<path class="t" d="M3.5 4.75v6.6c0 .5.2 1 .55 1.35l8 8a1.5 1.5 0 0 0 2.1 0l6.1-6.1a1.5 1.5 0 0 0 0-2.1l-8-8a1.9 1.9 0 0 0-1.35-.55H4.75c-.7 0-1.25.55-1.25 1.25z"/><path d="M3.5 4.75v6.6c0 .5.2 1 .55 1.35l8 8a1.5 1.5 0 0 0 2.1 0l6.1-6.1a1.5 1.5 0 0 0 0-2.1l-8-8a1.9 1.9 0 0 0-1.35-.55H4.75c-.7 0-1.25.55-1.25 1.25z"/><circle cx="8" cy="8" r="1.25"/>',
     check: '<path d="m5.5 12.5 4.25 4.25L18.5 8"/>',
@@ -277,7 +282,7 @@
     home: '<path class="t" d="M4.75 10.25 12 4.5l7.25 5.75v9.25H4.75z"/><path d="M3.75 11 12 4.5l8.25 6.5M5.25 9.75v9.75h13.5V9.75M10 19.5v-5.25h4v5.25"/>',
     grid: '<rect class="t" x="4" y="4" width="7" height="7" rx="2"/><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
     edit: '<path class="t" d="M4.5 19.5h3.75L18.9 8.85l-3.75-3.75L4.5 15.75z"/><path d="M4.5 19.5h3.75L18.9 8.85a1.5 1.5 0 0 0 0-2.1L17.25 5.1a1.5 1.5 0 0 0-2.1 0L4.5 15.75zM13.5 6.75l3.75 3.75"/>',
-    coins: '<g stroke="#1B2F6E" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"><path fill="#A3EFEA" d="M2.6 6.6v9.9c0 1.8 2.65 3.25 5.95 3.25s5.95-1.45 5.95-3.25V6.6z"/><path fill="none" d="M2.6 9.9c0 1.8 2.65 3.25 5.95 3.25M2.6 13.2c0 1.8 2.65 3.25 5.95 3.25"/><ellipse fill="#A3EFEA" cx="8.55" cy="6.6" rx="5.95" ry="3.25"/><circle fill="#FCEBD9" cx="15.7" cy="15.2" r="6"/></g><path fill="#E0094F" stroke="none" d="m15.7 11.7 1.08 2.18 2.4.35-1.74 1.7.41 2.39-2.15-1.13-2.15 1.13.41-2.39-1.74-1.7 2.4-.35z"/>',
+    coins: '<g stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path fill="none" d="M2.6 6.6v9.9c0 1.8 2.65 3.25 5.95 3.25s5.95-1.45 5.95-3.25V6.6z"/><path fill="none" d="M2.6 9.9c0 1.8 2.65 3.25 5.95 3.25M2.6 13.2c0 1.8 2.65 3.25 5.95 3.25"/><ellipse fill="none" cx="8.55" cy="6.6" rx="5.95" ry="3.25"/><circle fill="none" cx="15.7" cy="15.2" r="6"/></g><path fill="none" stroke="none" d="m15.7 11.7 1.08 2.18 2.4.35-1.74 1.7.41 2.39-2.15-1.13-2.15 1.13.41-2.39-1.74-1.7 2.4-.35z"/>',
     ticket: '<path class="t" d="M3.5 8.25a2 2 0 0 0 2-2h13a2 2 0 0 0 2 2v1.5a2.25 2.25 0 0 0 0 4.5v1.5a2 2 0 0 0-2 2h-13a2 2 0 0 0-2-2v-1.5a2.25 2.25 0 0 0 0-4.5z"/><path d="M3.5 8.25a2 2 0 0 0 2-2h13a2 2 0 0 0 2 2v1.5a2.25 2.25 0 0 0 0 4.5v1.5a2 2 0 0 0-2 2h-13a2 2 0 0 0-2-2v-1.5a2.25 2.25 0 0 0 0-4.5z"/><path d="M14.25 6.75v10.5" stroke-dasharray="1.5 2.25"/>',
     palette: '<path class="t" d="M12 3.75a8.25 8.25 0 1 0 0 16.5c1.15 0 1.75-.85 1.75-1.75 0-1.15-1-1.55-1-2.65 0-1 .8-1.6 1.75-1.6h2.1a3.6 3.6 0 0 0 3.6-3.6c0-3.65-3.65-6.9-8.2-6.9z"/><path d="M12 3.75a8.25 8.25 0 1 0 0 16.5c1.15 0 1.75-.85 1.75-1.75 0-1.15-1-1.55-1-2.65 0-1 .8-1.6 1.75-1.6h2.1a3.6 3.6 0 0 0 3.6-3.6c0-3.65-3.65-6.9-8.2-6.9z"/><circle cx="7.75" cy="11" r="1.1"/><circle cx="10.25" cy="7.5" r="1.1"/><circle cx="14.5" cy="7.5" r="1.1"/>',
     sun: '<circle class="t" cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="4"/><path d="M12 3v1.75M12 19.25V21M3 12h1.75M19.25 12H21M5.65 5.65l1.25 1.25M17.1 17.1l1.25 1.25M5.65 18.35l1.25-1.25M17.1 6.9l1.25-1.25"/>',
@@ -287,6 +292,7 @@
     sort: '<path d="M7.5 5v14M7.5 19l-3.25-3.25M7.5 19l3.25-3.25M16.5 19V5M16.5 5l-3.25 3.25M16.5 5l3.25 3.25"/>',
     eye: '<circle class="t" cx="12" cy="12" r="3"/><path d="M2.75 12S6.25 5.75 12 5.75 21.25 12 21.25 12 17.75 18.25 12 18.25 2.75 12 2.75 12z"/><circle cx="12" cy="12" r="3"/>',
     image: '<path class="t" d="m3.5 17 5-5 4.25 4.25 2.5-2.5 5.25 5.25H5.5a2 2 0 0 1-2-2z"/><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="15.25" cy="9" r="1.5"/><path d="m3.5 17 5-5 4.25 4.25M12.75 16.25l2.5-2.5 5.25 5.25"/>',
+    bag: '<path d="M5 8h14l-1 12H6z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/>',
     basket: '<g transform="translate(.5 1.2) scale(.058)"><path fill="currentColor" stroke="none" d="M368.813 227.556C364.537 261.171 356.735 296.823 343.769 342.188C338.38 357.995 322.932 369.405 306.373 370.004H90.4033C73.6901 369.405 58.2603 357.978 52.8545 342.188C39.9044 296.836 32.1034 261.187 27.8096 227.556C29.0583 227.693 30.2903 227.795 31.5391 227.812C86.8803 228.753 142.594 229.215 198.329 229.215C254.047 229.215 309.777 228.736 365.101 227.812C366.332 227.795 367.582 227.693 368.813 227.556ZM338.364 293.896C335.987 293.331 333.608 294.803 333.044 297.181L325.141 330.606C323.96 335.601 321.292 340.46 317.392 344.634C315.732 346.413 315.835 349.201 317.614 350.878C318.47 351.665 319.547 352.059 320.625 352.059C321.805 352.059 323.003 351.597 323.858 350.656C328.802 345.353 332.207 339.126 333.746 332.643L341.666 299.216C342.23 296.855 340.759 294.46 338.364 293.896ZM104.636 245.979C103.661 245.98 102.686 246.065 101.729 246.219C92.1147 247.741 85.0149 256.619 85.9043 266.011C88.1793 289.996 91.9774 314.081 97.2461 337.586C99.0937 345.78 106.757 351.733 115.499 351.733C116.474 351.733 117.449 351.648 118.407 351.494C128.004 349.972 135.103 341.093 134.23 331.702C131.955 307.717 128.158 283.631 122.89 260.127C121.059 251.933 113.377 245.979 104.636 245.979ZM198.328 245.124C188.595 245.124 180.195 252.788 179.596 262.196C178.073 286.23 178.073 310.626 179.596 334.661C180.194 344.087 188.594 351.733 198.328 351.733C208.044 351.733 216.443 344.069 217.042 334.661C218.564 310.61 218.564 286.231 217.042 262.196C216.46 252.788 208.061 245.124 198.328 245.124ZM292.022 245.979C283.281 245.979 275.617 251.915 273.77 260.126C268.501 283.63 264.686 307.718 262.428 331.702C261.556 341.076 268.655 349.955 278.252 351.478C279.21 351.631 280.185 351.717 281.16 351.717C289.902 351.717 297.583 345.763 299.413 337.569C304.665 314.083 308.479 289.994 310.754 266.011C311.643 256.619 304.544 247.741 294.931 246.219C293.973 246.065 292.998 245.979 292.022 245.979ZM138.795 139.32C178.349 139.081 218.361 139.081 257.86 139.32C265.062 150.747 272.47 162.089 280.15 173.396C284.821 180.136 292.758 184.157 301.414 184.174C306.05 184.174 310.583 182.976 314.5 180.718C326.03 174.063 330.906 159.078 325.329 147.274C324.149 144.811 322.934 142.364 321.736 139.918C336.174 140.089 350.665 140.295 364.966 140.552C378.822 140.809 393.055 150.798 394.834 161.541C397.263 176.184 397.262 183.336 394.833 197.979C393.054 208.722 378.821 218.73 364.965 218.986C254.387 220.851 142.25 220.851 31.6904 218.986C17.8341 218.713 3.60173 208.722 1.82227 197.979C-0.606888 183.336 -0.606874 176.185 1.82227 161.542C3.60114 150.799 17.8338 140.791 31.6904 140.552C46.0256 140.312 60.5321 140.107 74.9189 139.919C73.7215 142.382 72.507 144.845 71.3096 147.309C65.75 159.061 70.6084 174.063 82.1553 180.718C86.0726 182.976 90.5892 184.174 95.2422 184.174C103.881 184.174 111.853 180.137 116.54 173.362C124.204 162.072 131.61 150.73 138.795 139.32ZM22.6943 194.335C20.7274 192.915 17.9561 193.36 16.5361 195.327C15.0992 197.294 15.5611 200.065 17.5283 201.485C24.85 206.788 33.9332 209.936 42.418 210.073C65.3042 210.45 88.4861 210.758 111.375 210.997H111.427C113.856 210.997 115.821 209.047 115.821 206.635C115.855 204.189 113.905 202.187 111.459 202.17C88.6077 201.93 65.427 201.64 42.5723 201.246C35.8492 201.127 28.5963 198.612 22.6943 194.335ZM220.158 0.0195312C225.906 0.0195312 231.141 2.61984 234.151 6.96484C265.696 53.4074 292.914 100.573 317.376 151.088C320.951 158.666 317.616 168.742 310.089 173.087C307.506 174.575 304.511 175.362 301.415 175.362C295.667 175.362 290.433 172.745 287.422 168.417C255.895 121.939 228.66 74.7917 204.215 24.2939C200.622 16.716 203.958 6.64003 211.485 2.29492C214.069 0.806714 217.062 0.0195859 220.158 0.0195312ZM176.499 0C179.596 0 182.589 0.787199 185.172 2.27539C192.699 6.62054 196.018 16.696 192.46 24.2402C167.997 74.773 140.763 121.934 109.253 168.363C106.242 172.743 100.991 175.343 95.2432 175.343C92.1466 175.343 89.1524 174.556 86.5693 173.067C79.0424 168.722 75.7065 158.647 79.2646 151.12C103.745 100.57 130.979 53.4089 162.489 6.97949C165.5 2.60018 170.751 1.33384e-05 176.499 0Z"/></g>',
     share: '<circle class="t" cx="17.5" cy="5.75" r="2.5"/><circle class="t" cx="6.5" cy="12" r="2.5"/><circle class="t" cx="17.5" cy="18.25" r="2.5"/><circle cx="17.5" cy="5.75" r="2.5"/><circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="18.25" r="2.5"/><path d="m8.7 10.8 6.6-3.85M8.7 13.2l6.6 3.85"/>',
     alert: '<path class="t" d="M12 3.75 21 19.5H3z"/><path d="M10.7 4.5a1.5 1.5 0 0 1 2.6 0l7.9 13.75a1.5 1.5 0 0 1-1.3 2.25H4.1a1.5 1.5 0 0 1-1.3-2.25zM12 9.5v4.25M12 16.75v.01"/>',
@@ -311,35 +317,56 @@
     tag: '<path class="t" d="M3.5 5v6.2c0 .55.2 1.05.6 1.45l7.55 7.55a1.6 1.6 0 0 0 2.3 0l6.1-6.1a1.6 1.6 0 0 0 0-2.3L12.5 4.25a2 2 0 0 0-1.4-.6H4.85c-.75 0-1.35.6-1.35 1.35z"/><path d="M3.5 5v6.2c0 .55.2 1.05.6 1.45l7.55 7.55a1.6 1.6 0 0 0 2.3 0l6.1-6.1a1.6 1.6 0 0 0 0-2.3L12.5 4.25a2 2 0 0 0-1.4-.6H4.85c-.75 0-1.35.6-1.35 1.35z"/><circle cx="7.6" cy="7.6" r="1.25"/><path d="m10.6 15.6 4.6-4.6"/><circle class="a" cx="11.2" cy="11.6" r="1.05"/><circle class="a" cx="14.6" cy="15" r="1.05"/>',
     box: '<path class="t" d="M4.25 10.25h15.5v8.25a2 2 0 0 1-2 2H6.25a2 2 0 0 1-2-2z"/><path d="M4.25 10.25h15.5v8.25a2 2 0 0 1-2 2H6.25a2 2 0 0 1-2-2zM3 7.75c0-.55.45-1 1-1h16c.55 0 1 .45 1 1v2.5H3zM12 6.75v13.75"/><path class="a" d="M12 6.75C10.9 4.4 7.6 3.9 7.6 5.6c0 1.2 2.2 1.15 4.4 1.15zm0 0c1.1-2.35 4.4-2.85 4.4-1.15 0 1.2-2.2 1.15-4.4 1.15z"/>'
   };
-  // Zero Sugar basket (from the brand Figma file), a solid shape in currentColor
-  function basketIcon(cls) {
-    return '<span class="i i--basket ' + (cls || "") + '" aria-hidden="true"><svg viewBox="0 0 397 371" fill="currentColor"><path d="M368.813 227.556C364.537 261.171 356.735 296.823 343.769 342.188C338.38 357.995 322.932 369.405 306.373 370.004H90.4033C73.6901 369.405 58.2603 357.978 52.8545 342.188C39.9044 296.836 32.1034 261.187 27.8096 227.556C29.0583 227.693 30.2903 227.795 31.5391 227.812C86.8803 228.753 142.594 229.215 198.329 229.215C254.047 229.215 309.777 228.736 365.101 227.812C366.332 227.795 367.582 227.693 368.813 227.556ZM338.364 293.896C335.987 293.331 333.608 294.803 333.044 297.181L325.141 330.606C323.96 335.601 321.292 340.46 317.392 344.634C315.732 346.413 315.835 349.201 317.614 350.878C318.47 351.665 319.547 352.059 320.625 352.059C321.805 352.059 323.003 351.597 323.858 350.656C328.802 345.353 332.207 339.126 333.746 332.643L341.666 299.216C342.23 296.855 340.759 294.46 338.364 293.896ZM104.636 245.979C103.661 245.98 102.686 246.065 101.729 246.219C92.1147 247.741 85.0149 256.619 85.9043 266.011C88.1793 289.996 91.9774 314.081 97.2461 337.586C99.0937 345.78 106.757 351.733 115.499 351.733C116.474 351.733 117.449 351.648 118.407 351.494C128.004 349.972 135.103 341.093 134.23 331.702C131.955 307.717 128.158 283.631 122.89 260.127C121.059 251.933 113.377 245.979 104.636 245.979ZM198.328 245.124C188.595 245.124 180.195 252.788 179.596 262.196C178.073 286.23 178.073 310.626 179.596 334.661C180.194 344.087 188.594 351.733 198.328 351.733C208.044 351.733 216.443 344.069 217.042 334.661C218.564 310.61 218.564 286.231 217.042 262.196C216.46 252.788 208.061 245.124 198.328 245.124ZM292.022 245.979C283.281 245.979 275.617 251.915 273.77 260.126C268.501 283.63 264.686 307.718 262.428 331.702C261.556 341.076 268.655 349.955 278.252 351.478C279.21 351.631 280.185 351.717 281.16 351.717C289.902 351.717 297.583 345.763 299.413 337.569C304.665 314.083 308.479 289.994 310.754 266.011C311.643 256.619 304.544 247.741 294.931 246.219C293.973 246.065 292.998 245.979 292.022 245.979ZM138.795 139.32C178.349 139.081 218.361 139.081 257.86 139.32C265.062 150.747 272.47 162.089 280.15 173.396C284.821 180.136 292.758 184.157 301.414 184.174C306.05 184.174 310.583 182.976 314.5 180.718C326.03 174.063 330.906 159.078 325.329 147.274C324.149 144.811 322.934 142.364 321.736 139.918C336.174 140.089 350.665 140.295 364.966 140.552C378.822 140.809 393.055 150.798 394.834 161.541C397.263 176.184 397.262 183.336 394.833 197.979C393.054 208.722 378.821 218.73 364.965 218.986C254.387 220.851 142.25 220.851 31.6904 218.986C17.8341 218.713 3.60173 208.722 1.82227 197.979C-0.606888 183.336 -0.606874 176.185 1.82227 161.542C3.60114 150.799 17.8338 140.791 31.6904 140.552C46.0256 140.312 60.5321 140.107 74.9189 139.919C73.7215 142.382 72.507 144.845 71.3096 147.309C65.75 159.061 70.6084 174.063 82.1553 180.718C86.0726 182.976 90.5892 184.174 95.2422 184.174C103.881 184.174 111.853 180.137 116.54 173.362C124.204 162.072 131.61 150.73 138.795 139.32ZM22.6943 194.335C20.7274 192.915 17.9561 193.36 16.5361 195.327C15.0992 197.294 15.5611 200.065 17.5283 201.485C24.85 206.788 33.9332 209.936 42.418 210.073C65.3042 210.45 88.4861 210.758 111.375 210.997H111.427C113.856 210.997 115.821 209.047 115.821 206.635C115.855 204.189 113.905 202.187 111.459 202.17C88.6077 201.93 65.427 201.64 42.5723 201.246C35.8492 201.127 28.5963 198.612 22.6943 194.335ZM220.158 0.0195312C225.906 0.0195312 231.141 2.61984 234.151 6.96484C265.696 53.4074 292.914 100.573 317.376 151.088C320.951 158.666 317.616 168.742 310.089 173.087C307.506 174.575 304.511 175.362 301.415 175.362C295.667 175.362 290.433 172.745 287.422 168.417C255.895 121.939 228.66 74.7917 204.215 24.2939C200.622 16.716 203.958 6.64003 211.485 2.29492C214.069 0.806714 217.062 0.0195859 220.158 0.0195312ZM176.499 0C179.596 0 182.589 0.787199 185.172 2.27539C192.699 6.62054 196.018 16.696 192.46 24.2402C167.997 74.773 140.763 121.934 109.253 168.363C106.242 172.743 100.991 175.343 95.2432 175.343C92.1466 175.343 89.1524 174.556 86.5693 173.067C79.0424 168.722 75.7065 158.647 79.2646 151.12C103.745 100.57 130.979 53.4089 162.489 6.97949C165.5 2.60018 170.751 1.33384e-05 176.499 0Z"/></svg></span>';
-  }
+  // Basic template: plain cart icon from the line set
+  function basketIcon(cls) { return icon("bag", cls); }
+
   // Brand illustration kit (Zero Sugar icon direction): navy outline, #7BC4BE cyan, cream, orange and raspberry
   var KIT_ICONS = {
-      "box": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#7BC4BE\" d=\"M4 10h16v8.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\"/><path fill=\"#FCEBD9\" d=\"M3 7.5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1V10H3z\"/><path fill=\"#E0094F\" d=\"M12 6.5c-1.2-2.6-4.6-3.1-4.6-1.2 0 1.3 2.4 1.2 4.6 1.2zm0 0c1.2-2.6 4.6-3.1 4.6-1.2 0 1.3-2.4 1.2-4.6 1.2z\"/><circle fill=\"#FCEBD9\" cx=\"12\" cy=\"15.2\" r=\"2.6\"/></g><g stroke=\"none\"><circle fill=\"#E0094F\" cx=\"12\" cy=\"15.2\" r=\"1.15\"/></g>",
-      "pin": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#FCEBD9\" d=\"M2.5 20 8 17.5l8 2.5 5.5-2.5V12L16 14.5 8 12l-5.5 2.5z\"/><path fill=\"#E0094F\" d=\"M12 16.5s-5-4.3-5-8.3a5 5 0 0 1 10 0c0 4-5 8.3-5 8.3z\"/><circle fill=\"#FCEBD9\" cx=\"12\" cy=\"8.2\" r=\"2\"/></g>",
-      "fav": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#E0094F\" d=\"M12 20s-7.5-4.6-9-9.2C2 7.8 4.1 5 7.2 5c2 0 3.5 1.1 4.8 2.8C13.3 6.1 14.8 5 16.8 5c3.1 0 5.2 2.8 4.2 5.8-1.5 4.6-9 9.2-9 9.2z\"/></g><g stroke=\"none\"><ellipse fill=\"#FCEBD9\" cx=\"7.4\" cy=\"9\" rx=\"1.4\" ry=\".8\" transform=\"rotate(-38 7.4 9)\"/></g>",
-      "profile": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#7BC4BE\" d=\"M4.5 20.5c.6-4 3.6-6.3 7.5-6.3s6.9 2.3 7.5 6.3z\"/><circle fill=\"#FCEBD9\" cx=\"12\" cy=\"8\" r=\"4.1\"/></g>",
-      "grid": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"#7BC4BE\" x=\"3.5\" y=\"3.5\" width=\"7.5\" height=\"7.5\" rx=\"2\"/><rect fill=\"#F7913A\" x=\"13\" y=\"3.5\" width=\"7.5\" height=\"7.5\" rx=\"2\"/><rect fill=\"#FCEBD9\" x=\"3.5\" y=\"13\" width=\"7.5\" height=\"7.5\" rx=\"2\"/><rect fill=\"#E0094F\" x=\"13\" y=\"13\" width=\"7.5\" height=\"7.5\" rx=\"2\"/></g>",
-      "logout": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#7BC4BE\" d=\"M4.5 3.5h9a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1h-9z\"/><circle fill=\"#FCEBD9\" cx=\"11.6\" cy=\"12.2\" r=\".9\"/></g><g stroke=\"none\"><path fill=\"#E0094F\" stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" d=\"M13.8 10.3h3.6V7.7l4.3 4.4-4.3 4.4v-2.6h-3.6z\"/></g>",
-      "truck": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"#FCEBD9\" x=\"2.5\" y=\"6\" width=\"11.5\" height=\"10\" rx=\"1.5\"/><path fill=\"#7BC4BE\" d=\"M14 9h3.6l3.4 3.5V16h-7z\"/><path fill=\"#FCEBD9\" d=\"M15.3 10.3h2l1.8 1.9h-3.8z\"/><circle fill=\"#1B2F6E\" cx=\"7\" cy=\"17.4\" r=\"2.1\"/><circle fill=\"#1B2F6E\" cx=\"17\" cy=\"17.4\" r=\"2.1\"/></g><g stroke=\"none\"><circle fill=\"#FCEBD9\" cx=\"7\" cy=\"17.4\" r=\".8\"/><circle fill=\"#FCEBD9\" cx=\"17\" cy=\"17.4\" r=\".8\"/><circle fill=\"#E0094F\" cx=\"8.2\" cy=\"11\" r=\"1.8\"/></g>",
-      "instant": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"#E0094F\" x=\"4\" y=\"10.3\" width=\"5.4\" height=\"1.65\" rx=\".82\"/><rect fill=\"#E0094F\" x=\"1.9\" y=\"12.9\" width=\"5.4\" height=\"1.65\" rx=\".82\"/><rect fill=\"#E0094F\" x=\"4\" y=\"15.5\" width=\"5.4\" height=\"1.65\" rx=\".82\"/><circle fill=\"#7BC4BE\" cx=\"14.6\" cy=\"12\" r=\"7.6\"/><circle fill=\"#FCEBD9\" cx=\"14.6\" cy=\"12\" r=\"5.25\"/><path fill=\"none\" stroke-width=\"1\" d=\"M14.60 8.20L14.60 7.30M17.43 9.17L17.85 8.75M18.40 12.00L19.30 12.00M17.43 14.83L17.85 15.25M14.60 15.80L14.60 16.70M11.77 14.83L11.35 15.25M10.80 12.00L9.90 12.00M11.77 9.17L11.35 8.75\"/><path fill=\"none\" stroke-width=\"1.25\" d=\"M14.6 12L17.00 9.60\"/><circle fill=\"#E0094F\" cx=\"14.6\" cy=\"12\" r=\"1.05\"/></g>",
-      "calendar": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"#7BC4BE\" x=\"2.5\" y=\"5\" width=\"15.5\" height=\"14\" rx=\"2.2\"/><rect fill=\"#E0094F\" x=\"5.6\" y=\"3\" width=\"1.8\" height=\"4\" rx=\".9\"/><rect fill=\"#E0094F\" x=\"13.1\" y=\"3\" width=\"1.8\" height=\"4\" rx=\".9\"/><circle fill=\"#F7913A\" cx=\"17.6\" cy=\"17\" r=\"4.7\"/><circle fill=\"#FCEBD9\" cx=\"17.6\" cy=\"17\" r=\"3.1\"/><path fill=\"none\" d=\"M17.6 15.2V17l1.3.9\"/></g><g stroke=\"none\"><g fill=\"#FCEBD9\"><rect x=\"5\" y=\"9.4\" width=\"2.4\" height=\"2\" rx=\".5\"/><rect x=\"9\" y=\"9.4\" width=\"2.4\" height=\"2\" rx=\".5\"/><rect x=\"13\" y=\"9.4\" width=\"2.4\" height=\"2\" rx=\".5\"/><rect x=\"5\" y=\"13.2\" width=\"2.4\" height=\"2\" rx=\".5\"/><rect x=\"9\" y=\"13.2\" width=\"2.4\" height=\"2\" rx=\".5\"/></g></g>",
-      "store": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#7BC4BE\" d=\"M4.5 11h15v8.5a1 1 0 0 1-1 1h-13a1 1 0 0 1-1-1z\"/><rect fill=\"#FCEBD9\" x=\"6.5\" y=\"13.3\" width=\"5\" height=\"3.6\" rx=\".8\"/><rect fill=\"#F7913A\" x=\"13.4\" y=\"13.3\" width=\"3.9\" height=\"7.2\"/><path fill=\"#E0094F\" d=\"M3.5 7 5 3.5h14L20.5 7v1.4a2 2 0 0 1-4 0 2 2 0 0 1-4.5 0 2 2 0 0 1-4.5 0 2 2 0 0 1-4 0z\"/><path fill=\"none\" d=\"M7.6 3.5 7 8.5M12 3.5v5M16.4 3.5l.6 5\"/></g>",
-      "refresh": "<path fill=\"none\" stroke=\"#1B2F6E\" stroke-width=\"4.4\" stroke-linecap=\"round\" d=\"M5.62 10.29A6.6 6.6 0 0 1 17.41 8.21M18.38 13.71A6.6 6.6 0 0 1 6.59 15.79\"/><path fill=\"none\" stroke=\"#7BC4BE\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M5.62 10.29A6.6 6.6 0 0 1 17.41 8.21\"/><path fill=\"none\" stroke=\"#E0094F\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M18.38 13.71A6.6 6.6 0 0 1 6.59 15.79\"/><path fill=\"#7BC4BE\" stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" d=\"M19.95 6.44L19.64 11.41L14.87 9.99z\"/><path fill=\"#E0094F\" stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" d=\"M4.05 17.56L4.36 12.59L9.13 14.01z\"/>",
-      "gift": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"#7BC4BE\" x=\"4.5\" y=\"11\" width=\"15\" height=\"9.5\" rx=\"1.5\"/><rect fill=\"#FCEBD9\" x=\"3.5\" y=\"7.5\" width=\"17\" height=\"3.5\" rx=\"1\"/><path fill=\"#E0094F\" d=\"M10.8 7.5h2.4v13h-2.4z\"/><path fill=\"#E0094F\" d=\"M12 7.5C10.8 5 7.3 4.5 7.3 6.3c0 1.3 2.5 1.2 4.7 1.2zm0 0c1.2-2.5 4.7-3 4.7-1.2 0 1.3-2.5 1.2-4.7 1.2z\"/></g>",
-      "tag": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#7BC4BE\" d=\"M3.5 5v6.2c0 .55.2 1.05.6 1.45l7.55 7.55a1.6 1.6 0 0 0 2.3 0l6.1-6.1a1.6 1.6 0 0 0 0-2.3L12.5 4.25a2 2 0 0 0-1.4-.6H4.85c-.75 0-1.35.6-1.35 1.35z\"/><circle fill=\"#FCEBD9\" cx=\"7.6\" cy=\"7.6\" r=\"1.4\"/></g><g stroke=\"none\"><g fill=\"#E0094F\"><circle cx=\"11\" cy=\"11.6\" r=\"1.1\"/><circle cx=\"14.6\" cy=\"15.2\" r=\"1.1\"/></g><path fill=\"none\" stroke=\"#E0094F\" stroke-width=\"1.4\" stroke-linecap=\"round\" d=\"m10.5 15.9 4.6-4.6\"/></g>",
-      "route": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" stroke-dasharray=\"1.6 1.8\" d=\"M5.5 19.5c3 0 2.5-4.5 6-4.5s4.5 3 7.5 3\"/><circle fill=\"#F7913A\" cx=\"19\" cy=\"18\" r=\"1.7\"/><path fill=\"#E0094F\" d=\"M7.5 13s-3.9-3.2-3.9-6.1a3.9 3.9 0 0 1 7.8 0c0 2.9-3.9 6.1-3.9 6.1z\"/><circle fill=\"#FCEBD9\" cx=\"7.5\" cy=\"6.9\" r=\"1.5\"/></g>",
-      "cash": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"#7BC4BE\" x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"1.8\"/><path fill=\"#F7913A\" d=\"M2.5 9.6A3.6 3.6 0 0 0 6.1 6H4.3a1.8 1.8 0 0 0-1.8 1.8zM21.5 9.6A3.6 3.6 0 0 1 17.9 6h1.8a1.8 1.8 0 0 1 1.8 1.8zM2.5 14.4A3.6 3.6 0 0 1 6.1 18H4.3a1.8 1.8 0 0 1-1.8-1.8zM21.5 14.4A3.6 3.6 0 0 0 17.9 18h1.8a1.8 1.8 0 0 0 1.8-1.8z\"/><circle fill=\"#FCEBD9\" cx=\"12\" cy=\"12\" r=\"3.7\"/></g><g stroke=\"none\"><path fill=\"none\" stroke=\"#E0094F\" stroke-width=\"1.3\" stroke-linecap=\"round\" d=\"M13.2 10.6c-.3-.5-.8-.7-1.3-.7-.7 0-1.3.4-1.3 1s.6.8 1.3 1 1.4.4 1.4 1.1-.6 1.1-1.4 1.1c-.6 0-1.1-.3-1.4-.8M11.95 9.1v.8M11.95 14.2v.8\"/></g>",
-      "card": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"#7BC4BE\" x=\"2.5\" y=\"5.5\" width=\"19\" height=\"13\" rx=\"2\"/><rect fill=\"#F7913A\" x=\"5\" y=\"8.4\" width=\"4\" height=\"3.2\" rx=\".7\"/><path fill=\"none\" d=\"M5 15.4h2.5M9 15.4h2.5M16.8 9a2 2 0 0 1 0 2.6M18.4 8a3.5 3.5 0 0 1 0 4.6\"/></g><g stroke=\"none\"><circle fill=\"#E0094F\" cx=\"17.6\" cy=\"15.3\" r=\"1.4\"/></g>",
-      "chat": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#7BC4BE\" d=\"M19 9.5h1a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 1-1.5 1.5h-.5v2.6L16.4 18H12a1.5 1.5 0 0 1-1.5-1.5V15\"/><path fill=\"#FCEBD9\" d=\"M4.5 3.8h12a2.5 2.5 0 0 1 2.5 2.5v6a2.5 2.5 0 0 1-2.5 2.5H9.2L5.8 17.7v-2.9H4.5A2.5 2.5 0 0 1 2 12.3v-6a2.5 2.5 0 0 1 2.5-2.5z\"/></g><g stroke=\"none\"><g fill=\"#E0094F\"><circle cx=\"7\" cy=\"9.3\" r=\"1.05\"/><circle cx=\"10.5\" cy=\"9.3\" r=\"1.05\"/><circle cx=\"14\" cy=\"9.3\" r=\"1.05\"/></g></g>",
-      "bell": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#FCEBD9\" d=\"M5.5 16.5c1.2-1 1.5-2.4 1.5-4.5V10a5 5 0 0 1 10 0v2c0 2.1.3 3.5 1.5 4.5z\"/><path fill=\"#F7913A\" d=\"M4.5 16.5h15v1.4a.7.7 0 0 1-.7.7H5.2a.7.7 0 0 1-.7-.7z\"/><path fill=\"#FCEBD9\" d=\"M10 18.6a2 2 0 0 0 4 0\"/><circle fill=\"#E0094F\" cx=\"16.9\" cy=\"5.6\" r=\"2.3\"/></g>",
-      "clock": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle fill=\"#7BC4BE\" cx=\"12\" cy=\"12\" r=\"9\"/><circle fill=\"#FCEBD9\" cx=\"12\" cy=\"12\" r=\"6.5\"/><path fill=\"none\" d=\"M12 8.2V12l2.6 1.6\"/></g><g stroke=\"none\"><circle fill=\"#E0094F\" cx=\"12\" cy=\"12\" r=\"1\"/></g>",
-      "phone": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#7BC4BE\" d=\"M6.6 3.5h2.6l1.6 4.2-2 1.5a10.5 10.5 0 0 0 6 6l1.5-2 4.2 1.6v2.6a2 2 0 0 1-2.1 2A16 16 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z\"/></g><g stroke=\"none\"><path fill=\"none\" stroke=\"#E0094F\" stroke-width=\"1.5\" stroke-linecap=\"round\" d=\"M14.5 3.6a6 6 0 0 1 5.9 5.9M14.5 6.7a2.9 2.9 0 0 1 2.8 2.8\"/></g>",
-      "ticket": "<g stroke=\"#1B2F6E\" stroke-width=\"1.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#FCEBD9\" transform=\"rotate(-12 12 9)\" d=\"M5 4.5h14a1 1 0 0 1 1 1v1.8a1.7 1.7 0 0 0 0 3.4v1.8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1.8a1.7 1.7 0 0 0 0-3.4V5.5a1 1 0 0 1 1-1z\"/><path fill=\"#7BC4BE\" d=\"M4.5 9h15a1 1 0 0 1 1 1v2.2a2 2 0 0 0 0 4v2.3a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-2.3a2 2 0 0 0 0-4V10a1 1 0 0 1 1-1z\"/><path fill=\"none\" stroke=\"#FCEBD9\" stroke-width=\"1.3\" stroke-dasharray=\"1.2 1.5\" d=\"M15.5 10.6v7.3\"/></g><g stroke=\"none\"><path fill=\"#E0094F\" d=\"m9.4 11 .9 1.85 2.05.3-1.48 1.44.35 2.03-1.82-.96-1.82.96.35-2.03-1.48-1.44 2.05-.3z\"/></g>"
+      "box": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M4 10h16v8.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\"/><path fill=\"none\" d=\"M3 7.5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1V10H3z\"/><path fill=\"none\" d=\"M12 6.5c-1.2-2.6-4.6-3.1-4.6-1.2 0 1.3 2.4 1.2 4.6 1.2zm0 0c1.2-2.6 4.6-3.1 4.6-1.2 0 1.3-2.4 1.2-4.6 1.2z\"/><circle fill=\"none\" cx=\"12\" cy=\"15.2\" r=\"2.6\"/></g><g stroke=\"none\"><circle fill=\"none\" cx=\"12\" cy=\"15.2\" r=\"1.15\"/></g>",
+      "pin": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M2.5 20 8 17.5l8 2.5 5.5-2.5V12L16 14.5 8 12l-5.5 2.5z\"/><path fill=\"none\" d=\"M12 16.5s-5-4.3-5-8.3a5 5 0 0 1 10 0c0 4-5 8.3-5 8.3z\"/><circle fill=\"none\" cx=\"12\" cy=\"8.2\" r=\"2\"/></g>",
+      "fav": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M12 20s-7.5-4.6-9-9.2C2 7.8 4.1 5 7.2 5c2 0 3.5 1.1 4.8 2.8C13.3 6.1 14.8 5 16.8 5c3.1 0 5.2 2.8 4.2 5.8-1.5 4.6-9 9.2-9 9.2z\"/></g><g stroke=\"none\"><ellipse fill=\"none\" cx=\"7.4\" cy=\"9\" rx=\"1.4\" ry=\".8\" transform=\"rotate(-38 7.4 9)\"/></g>",
+      "profile": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M4.5 20.5c.6-4 3.6-6.3 7.5-6.3s6.9 2.3 7.5 6.3z\"/><circle fill=\"none\" cx=\"12\" cy=\"8\" r=\"4.1\"/></g>",
+      "grid": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"none\" x=\"3.5\" y=\"3.5\" width=\"7.5\" height=\"7.5\" rx=\"2\"/><rect fill=\"none\" x=\"13\" y=\"3.5\" width=\"7.5\" height=\"7.5\" rx=\"2\"/><rect fill=\"none\" x=\"3.5\" y=\"13\" width=\"7.5\" height=\"7.5\" rx=\"2\"/><rect fill=\"none\" x=\"13\" y=\"13\" width=\"7.5\" height=\"7.5\" rx=\"2\"/></g>",
+      "logout": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M4.5 3.5h9a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1h-9z\"/><circle fill=\"none\" cx=\"11.6\" cy=\"12.2\" r=\".9\"/></g><g stroke=\"none\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" d=\"M13.8 10.3h3.6V7.7l4.3 4.4-4.3 4.4v-2.6h-3.6z\"/></g>",
+      "truck": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"none\" x=\"2.5\" y=\"6\" width=\"11.5\" height=\"10\" rx=\"1.5\"/><path fill=\"none\" d=\"M14 9h3.6l3.4 3.5V16h-7z\"/><path fill=\"none\" d=\"M15.3 10.3h2l1.8 1.9h-3.8z\"/><circle fill=\"currentColor\" cx=\"7\" cy=\"17.4\" r=\"2.1\"/><circle fill=\"currentColor\" cx=\"17\" cy=\"17.4\" r=\"2.1\"/></g><g stroke=\"none\"><circle fill=\"none\" cx=\"7\" cy=\"17.4\" r=\".8\"/><circle fill=\"none\" cx=\"17\" cy=\"17.4\" r=\".8\"/><circle fill=\"none\" cx=\"8.2\" cy=\"11\" r=\"1.8\"/></g>",
+      "instant": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"none\" x=\"4\" y=\"10.3\" width=\"5.4\" height=\"1.65\" rx=\".82\"/><rect fill=\"none\" x=\"1.9\" y=\"12.9\" width=\"5.4\" height=\"1.65\" rx=\".82\"/><rect fill=\"none\" x=\"4\" y=\"15.5\" width=\"5.4\" height=\"1.65\" rx=\".82\"/><circle fill=\"none\" cx=\"14.6\" cy=\"12\" r=\"7.6\"/><circle fill=\"none\" cx=\"14.6\" cy=\"12\" r=\"5.25\"/><path fill=\"none\" stroke-width=\"1\" d=\"M14.60 8.20L14.60 7.30M17.43 9.17L17.85 8.75M18.40 12.00L19.30 12.00M17.43 14.83L17.85 15.25M14.60 15.80L14.60 16.70M11.77 14.83L11.35 15.25M10.80 12.00L9.90 12.00M11.77 9.17L11.35 8.75\"/><path fill=\"none\" stroke-width=\"1.25\" d=\"M14.6 12L17.00 9.60\"/><circle fill=\"none\" cx=\"14.6\" cy=\"12\" r=\"1.05\"/></g>",
+      "calendar": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"none\" x=\"2.5\" y=\"5\" width=\"15.5\" height=\"14\" rx=\"2.2\"/><rect fill=\"none\" x=\"5.6\" y=\"3\" width=\"1.8\" height=\"4\" rx=\".9\"/><rect fill=\"none\" x=\"13.1\" y=\"3\" width=\"1.8\" height=\"4\" rx=\".9\"/><circle fill=\"none\" cx=\"17.6\" cy=\"17\" r=\"4.7\"/><circle fill=\"none\" cx=\"17.6\" cy=\"17\" r=\"3.1\"/><path fill=\"none\" d=\"M17.6 15.2V17l1.3.9\"/></g><g stroke=\"none\"><g fill=\"none\"><rect x=\"5\" y=\"9.4\" width=\"2.4\" height=\"2\" rx=\".5\"/><rect x=\"9\" y=\"9.4\" width=\"2.4\" height=\"2\" rx=\".5\"/><rect x=\"13\" y=\"9.4\" width=\"2.4\" height=\"2\" rx=\".5\"/><rect x=\"5\" y=\"13.2\" width=\"2.4\" height=\"2\" rx=\".5\"/><rect x=\"9\" y=\"13.2\" width=\"2.4\" height=\"2\" rx=\".5\"/></g></g>",
+      "store": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M4.5 11h15v8.5a1 1 0 0 1-1 1h-13a1 1 0 0 1-1-1z\"/><rect fill=\"none\" x=\"6.5\" y=\"13.3\" width=\"5\" height=\"3.6\" rx=\".8\"/><rect fill=\"none\" x=\"13.4\" y=\"13.3\" width=\"3.9\" height=\"7.2\"/><path fill=\"none\" d=\"M3.5 7 5 3.5h14L20.5 7v1.4a2 2 0 0 1-4 0 2 2 0 0 1-4.5 0 2 2 0 0 1-4.5 0 2 2 0 0 1-4 0z\"/><path fill=\"none\" d=\"M7.6 3.5 7 8.5M12 3.5v5M16.4 3.5l.6 5\"/></g>",
+      "refresh": "<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" d=\"M5.62 10.29A6.6 6.6 0 0 1 17.41 8.21M18.38 13.71A6.6 6.6 0 0 1 6.59 15.79\"/><path fill=\"none\" stroke=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M5.62 10.29A6.6 6.6 0 0 1 17.41 8.21\"/><path fill=\"none\" stroke=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M18.38 13.71A6.6 6.6 0 0 1 6.59 15.79\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" d=\"M19.95 6.44L19.64 11.41L14.87 9.99z\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" d=\"M4.05 17.56L4.36 12.59L9.13 14.01z\"/>",
+      "gift": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"none\" x=\"4.5\" y=\"11\" width=\"15\" height=\"9.5\" rx=\"1.5\"/><rect fill=\"none\" x=\"3.5\" y=\"7.5\" width=\"17\" height=\"3.5\" rx=\"1\"/><path fill=\"none\" d=\"M10.8 7.5h2.4v13h-2.4z\"/><path fill=\"none\" d=\"M12 7.5C10.8 5 7.3 4.5 7.3 6.3c0 1.3 2.5 1.2 4.7 1.2zm0 0c1.2-2.5 4.7-3 4.7-1.2 0 1.3-2.5 1.2-4.7 1.2z\"/></g>",
+      "tag": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M3.5 5v6.2c0 .55.2 1.05.6 1.45l7.55 7.55a1.6 1.6 0 0 0 2.3 0l6.1-6.1a1.6 1.6 0 0 0 0-2.3L12.5 4.25a2 2 0 0 0-1.4-.6H4.85c-.75 0-1.35.6-1.35 1.35z\"/><circle fill=\"none\" cx=\"7.6\" cy=\"7.6\" r=\"1.4\"/></g><g stroke=\"none\"><g fill=\"none\"><circle cx=\"11\" cy=\"11.6\" r=\"1.1\"/><circle cx=\"14.6\" cy=\"15.2\" r=\"1.1\"/></g><path fill=\"none\" stroke=\"none\" stroke-width=\"1.4\" stroke-linecap=\"round\" d=\"m10.5 15.9 4.6-4.6\"/></g>",
+      "route": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" stroke-dasharray=\"1.6 1.8\" d=\"M5.5 19.5c3 0 2.5-4.5 6-4.5s4.5 3 7.5 3\"/><circle fill=\"none\" cx=\"19\" cy=\"18\" r=\"1.7\"/><path fill=\"none\" d=\"M7.5 13s-3.9-3.2-3.9-6.1a3.9 3.9 0 0 1 7.8 0c0 2.9-3.9 6.1-3.9 6.1z\"/><circle fill=\"none\" cx=\"7.5\" cy=\"6.9\" r=\"1.5\"/></g>",
+      "cash": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"none\" x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"1.8\"/><path fill=\"none\" d=\"M2.5 9.6A3.6 3.6 0 0 0 6.1 6H4.3a1.8 1.8 0 0 0-1.8 1.8zM21.5 9.6A3.6 3.6 0 0 1 17.9 6h1.8a1.8 1.8 0 0 1 1.8 1.8zM2.5 14.4A3.6 3.6 0 0 1 6.1 18H4.3a1.8 1.8 0 0 1-1.8-1.8zM21.5 14.4A3.6 3.6 0 0 0 17.9 18h1.8a1.8 1.8 0 0 0 1.8-1.8z\"/><circle fill=\"none\" cx=\"12\" cy=\"12\" r=\"3.7\"/></g><g stroke=\"none\"><path fill=\"none\" stroke=\"none\" stroke-width=\"1.3\" stroke-linecap=\"round\" d=\"M13.2 10.6c-.3-.5-.8-.7-1.3-.7-.7 0-1.3.4-1.3 1s.6.8 1.3 1 1.4.4 1.4 1.1-.6 1.1-1.4 1.1c-.6 0-1.1-.3-1.4-.8M11.95 9.1v.8M11.95 14.2v.8\"/></g>",
+      "card": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect fill=\"none\" x=\"2.5\" y=\"5.5\" width=\"19\" height=\"13\" rx=\"2\"/><rect fill=\"none\" x=\"5\" y=\"8.4\" width=\"4\" height=\"3.2\" rx=\".7\"/><path fill=\"none\" d=\"M5 15.4h2.5M9 15.4h2.5M16.8 9a2 2 0 0 1 0 2.6M18.4 8a3.5 3.5 0 0 1 0 4.6\"/></g><g stroke=\"none\"><circle fill=\"none\" cx=\"17.6\" cy=\"15.3\" r=\"1.4\"/></g>",
+      "chat": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M19 9.5h1a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 1-1.5 1.5h-.5v2.6L16.4 18H12a1.5 1.5 0 0 1-1.5-1.5V15\"/><path fill=\"none\" d=\"M4.5 3.8h12a2.5 2.5 0 0 1 2.5 2.5v6a2.5 2.5 0 0 1-2.5 2.5H9.2L5.8 17.7v-2.9H4.5A2.5 2.5 0 0 1 2 12.3v-6a2.5 2.5 0 0 1 2.5-2.5z\"/></g><g stroke=\"none\"><g fill=\"none\"><circle cx=\"7\" cy=\"9.3\" r=\"1.05\"/><circle cx=\"10.5\" cy=\"9.3\" r=\"1.05\"/><circle cx=\"14\" cy=\"9.3\" r=\"1.05\"/></g></g>",
+      "bell": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M5.5 16.5c1.2-1 1.5-2.4 1.5-4.5V10a5 5 0 0 1 10 0v2c0 2.1.3 3.5 1.5 4.5z\"/><path fill=\"none\" d=\"M4.5 16.5h15v1.4a.7.7 0 0 1-.7.7H5.2a.7.7 0 0 1-.7-.7z\"/><path fill=\"none\" d=\"M10 18.6a2 2 0 0 0 4 0\"/><circle fill=\"none\" cx=\"16.9\" cy=\"5.6\" r=\"2.3\"/></g>",
+      "clock": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle fill=\"none\" cx=\"12\" cy=\"12\" r=\"9\"/><circle fill=\"none\" cx=\"12\" cy=\"12\" r=\"6.5\"/><path fill=\"none\" d=\"M12 8.2V12l2.6 1.6\"/></g><g stroke=\"none\"><circle fill=\"none\" cx=\"12\" cy=\"12\" r=\"1\"/></g>",
+      "phone": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" d=\"M6.6 3.5h2.6l1.6 4.2-2 1.5a10.5 10.5 0 0 0 6 6l1.5-2 4.2 1.6v2.6a2 2 0 0 1-2.1 2A16 16 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z\"/></g><g stroke=\"none\"><path fill=\"none\" stroke=\"none\" stroke-width=\"1.5\" stroke-linecap=\"round\" d=\"M14.5 3.6a6 6 0 0 1 5.9 5.9M14.5 6.7a2.9 2.9 0 0 1 2.8 2.8\"/></g>",
+      "ticket": "<g stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" transform=\"rotate(-12 12 9)\" d=\"M5 4.5h14a1 1 0 0 1 1 1v1.8a1.7 1.7 0 0 0 0 3.4v1.8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1.8a1.7 1.7 0 0 0 0-3.4V5.5a1 1 0 0 1 1-1z\"/><path fill=\"none\" d=\"M4.5 9h15a1 1 0 0 1 1 1v2.2a2 2 0 0 0 0 4v2.3a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-2.3a2 2 0 0 0 0-4V10a1 1 0 0 1 1-1z\"/><path fill=\"none\" stroke=\"none\" stroke-width=\"1.3\" stroke-dasharray=\"1.2 1.5\" d=\"M15.5 10.6v7.3\"/></g><g stroke=\"none\"><path fill=\"none\" d=\"m9.4 11 .9 1.85 2.05.3-1.48 1.44.35 2.03-1.82-.96-1.82.96.35-2.03-1.48-1.44 2.05-.3z\"/></g>"
   };
   Object.keys(KIT_ICONS).forEach(function (k) { ICONS[k] = KIT_ICONS[k]; delete POP_ICONS[k]; });
+  // Basic template: plain single-weight line icons for delivery / pickup / timing / payment options
+  var SIMPLE_ICONS = {
+    truck: '<path d="M2.75 6.75h11v9.5h-11z"/><path d="M13.75 10h4l3.5 3.5v2.75h-7.5"/><circle cx="7" cy="17.75" r="1.75"/><circle cx="17.25" cy="17.75" r="1.75"/>',
+    store: '<path d="M4 9.5 5.5 4.75h13L20 9.5z"/><path d="M5 9.5v10h14v-10"/><path d="M10 19.5v-5h4v5"/>',
+    instant: '<path d="M13 3 5.5 13.5H12l-1 7.5 7.5-10.5H12z"/>',
+    calendar: '<rect x="3.75" y="5" width="16.5" height="15" rx="2"/><path d="M3.75 9.5h16.5M8 3v4M16 3v4"/>',
+    cash: '<rect x="2.75" y="6.5" width="18.5" height="11" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 10v4M18 10v4"/>',
+    card: '<rect x="2.75" y="5.5" width="18.5" height="13" rx="2"/><path d="M2.75 10h18.5M6.5 14.5h4"/>',
+    phone: '<path d="M6.6 3.75h2.5l1.5 4-2 1.5a10.5 10.5 0 0 0 6.15 6.15l1.5-2 4 1.5v2.5a2 2 0 0 1-2.2 2A16.25 16.25 0 0 1 4.6 5.95a2 2 0 0 1 2-2.2z"/>'
+  };
+  SIMPLE_ICONS.homeSolid = '<path d="M4 10.5 12 4l8 6.5"/><path d="M6 9v10.25h12V9"/><path d="M10 19.25v-5h4v5"/>';
+  SIMPLE_ICONS.briefcase = '<rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M9 7.5V5.75A1.75 1.75 0 0 1 10.75 4h2.5A1.75 1.75 0 0 1 15 5.75V7.5"/><path d="M3 12.5h18"/>';
+  SIMPLE_ICONS['grid'] = '<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>';
+  SIMPLE_ICONS['box'] = '<path d="M3.75 8 12 4l8.25 4v8L12 20l-8.25-4z"/><path d="M3.75 8 12 12l8.25-4M12 12v8"/>';
+  SIMPLE_ICONS['pin'] = '<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.25"/>';
+  SIMPLE_ICONS['fav'] = '<path d="M12 19.5s-7.5-4.6-7.5-10A4.25 4.25 0 0 1 12 6.9a4.25 4.25 0 0 1 7.5 2.6c0 5.4-7.5 10-7.5 10z"/>';
+  SIMPLE_ICONS['wallet'] = '<path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11v3"/><rect x="4" y="8" width="16" height="11" rx="2"/><path d="M15.5 13.5h1.5"/>';
+  SIMPLE_ICONS['coins'] = '<ellipse cx="12" cy="7" rx="7" ry="2.75"/><path d="M5 7v5c0 1.5 3.1 2.75 7 2.75s7-1.25 7-2.75V7"/><path d="M5 12v5c0 1.5 3.1 2.75 7 2.75s7-1.25 7-2.75v-5"/>';
+  SIMPLE_ICONS['ticket'] = '<path d="M4 7.5A1.5 1.5 0 0 1 5.5 6h13A1.5 1.5 0 0 1 20 7.5v2.25a2.25 2.25 0 0 0 0 4.5v2.25a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 16.5v-2.25a2.25 2.25 0 0 0 0-4.5z"/><path d="M14 6v12" stroke-dasharray="1.5 2"/>';
+  SIMPLE_ICONS['profile'] = '<circle cx="12" cy="8.5" r="3.75"/><path d="M4.75 20a7.25 7.25 0 0 1 14.5 0"/>';
+  SIMPLE_ICONS['logout'] = '<path d="M10 4.5H6.5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2H10"/><path d="M15 8l4 4-4 4M19 12H9.5"/>';
+  Object.keys(SIMPLE_ICONS).forEach(function (k) { ICONS[k] = SIMPLE_ICONS[k]; delete POP_ICONS[k]; });
   function icon(name, cls) {
     var pop = POP_ICONS[name] && document.documentElement.getAttribute("data-ly-brandicons") === "on";
     return '<span class="i ' + (pop ? "i--pop " : "") + (cls || "") + '" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="' + (pop ? "1.7" : "1.5") + '" stroke-linecap="round" stroke-linejoin="round">' + ((pop ? POP_ICONS[name] : ICONS[name]) || ICONS.image) + "</svg></span>";
@@ -425,7 +452,7 @@
     setTimeout(function () { t.classList.add("is-leaving"); setTimeout(function () { t.remove(); }, 260); }, 2600);
   }
   function confetti(x, y) {
-    var colors = ["var(--brand)", "var(--accent)", "var(--success)", "#FFD166"];
+    var colors = ["var(--brand)", "var(--accent)", "var(--success)", "var(--line-strong)"];
     for (var i = 0; i < 26; i++) {
       var c = document.createElement("span");
       c.className = "confetti";
@@ -791,12 +818,10 @@
     }
     function col(title, links) { return "<div><h4>" + title + "</h4><ul>" + links.map(function (l) { return '<li><a href="' + l[0] + '">' + l[1] + "</a></li>"; }).join("") + "</ul></div>"; }
     mount.outerHTML =
-      '<footer class="footer footer--brand">' +
-      '<div class="footer__wave" aria-hidden="true"></div>' +
+      '<footer class="footer footer--basic">' +
       '<div class="container">' +
-      '<div class="footer__news"><div class="footer__news-copy"><span class="eyebrow">Sweet news only</span><h3>Join the club</h3><p>New drops, offers and stories, once a week. No spam, promise.</p></div>' +
-      '<form data-demo-form="Thanks — you are subscribed!"><input class="input" type="email" required placeholder="Your email address" aria-label="Email" /><button class="btn">Subscribe ' + icon("arrow", "i-18") + '</button></form>' +
-      '<span class="footer__sticker footer__sticker--a" aria-hidden="true">Exclusive offers</span><span class="footer__sticker footer__sticker--b" aria-hidden="true">No spam</span></div>' +
+      '<div class="footer__news"><div class="footer__news-copy"><h3>Subscribe to our newsletter</h3><p>New products and offers, straight to your inbox.</p></div>' +
+      '<form data-demo-form="Thanks — you are subscribed!"><input class="input" type="email" required placeholder="Your email address" aria-label="Email" /><button class="btn btn--primary">Subscribe</button></form></div>' +
       '<div class="footer__cols"><div class="footer__brand">' + logoHTML() +
       '<p class="footer__about">Zero Sugar by Ketonista makes low-carb, keto, sugar-free and gluten-free food and drinks in Cairo: high-protein skinny subs, hot chocolates, iced lattes and…</p>' +
       '<div class="socials">' + "<a href=\"https://www.instagram.com/zerosugar.eg\" target=\"_blank\" rel=\"noopener\" aria-label=\"Instagram\">" + icon("insta", "i-18") + "</a>" + "<a href=\"https://www.facebook.com/Zerosugar.eg\" target=\"_blank\" rel=\"noopener\" aria-label=\"Facebook\">" + icon("fb", "i-18") + "</a>" + "</div></div>" +
@@ -1002,9 +1027,6 @@
       var id = b.dataset.fav, favs = Store.favs(), i = favs.indexOf(id);
       if (i > -1) favs.splice(i, 1); else favs.push(id);
       Store.setFavs(favs);
-      // bounce the heart (and a little ring burst when saving)
-      b.classList.remove("is-pop", "is-unpop"); void b.offsetWidth; b.classList.add(i > -1 ? "is-unpop" : "is-pop");
-      setTimeout(function () { b.classList.remove("is-pop", "is-unpop"); }, 700);
       toast(i > -1 ? "Removed from favourites" : "Saved to favourites");
     });
     on("favs", paintFavs);
@@ -1073,30 +1095,12 @@
   // directly above the subtotal, so it stays visible while the list scrolls.
   // Crossing the threshold (not landing on a page already above it) plays a short celebration:
   // the meter turns festive, the icon pops and a burst of confetti comes off it.
-  var shipWasFree = null;
   function shipMeterHTML(sub) {
     var left = CONFIG.freeShippingAt - sub, pct = Math.min(100, (sub / CONFIG.freeShippingAt) * 100), done = left <= 0;
-    var celebrate = done && shipWasFree === false;
-    setTimeout(function () { shipWasFree = done; if (celebrate) shipConfetti(); }, 0);
-    return '<div class="ship-meter' + (done ? " is-done" : "") + (celebrate ? " is-celebrate" : "") + '" role="status">' +
-      '<span class="ship-meter__icon">' + icon(done ? "check" : "truck", "i-16") + "</span>" +
-      '<div class="ship-meter__main"><span class="ship-meter__text">' + (done ? "<b>Yay! Free delivery</b> is yours" : "<b>" + money(left) + "</b> away from free delivery") + "</span>" +
-      '<span class="ship-meter__bar"><span style="width:' + pct + '%"></span></span></div></div>';
-  }
-  function shipConfetti() {
-    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    var colors = ["var(--brand)", "var(--accent)", "var(--heading, var(--ink))", "#FFD166", "#D7E8BD"];
-    $$(".ship-meter.is-celebrate").forEach(function (m) {
-      if (!m.offsetParent) return;
-      var box = document.createElement("span"); box.className = "ship-confetti"; box.setAttribute("aria-hidden", "true");
-      for (var k = 0; k < 26; k++) {
-        var c = document.createElement("i"), a = -Math.PI * (0.1 + 0.8 * Math.random()), d = 50 + Math.random() * 70;
-        c.style.cssText = "--x:" + Math.round(Math.cos(a) * d * 1.6) + "px;--y:" + Math.round(Math.sin(a) * d) + "px;--r:" + Math.round(Math.random() * 540 - 270) + "deg;--d:" + Math.round(Math.random() * 120) + "ms;background:" + colors[k % colors.length] + (k % 3 ? "" : ";border-radius:50%");
-        box.appendChild(c);
-      }
-      m.appendChild(box);
-      setTimeout(function () { if (box.parentNode) box.parentNode.removeChild(box); m.classList.remove("is-celebrate"); }, 1600);
-    });
+    return '<div class="ship-meter' + (done ? " is-done" : "") + '" role="status">' +
+      '<span class="ship-meter__icon">' + (done ? '<span class="ship-meter__emoji" aria-hidden="true">🎉</span>' : icon("truck", "i-16")) + "</span>" +
+      '<div class="ship-meter__main"><span class="ship-meter__text">' + (done ? "You've got <b>free delivery</b>" : "<b>" + money(left) + "</b> away from free delivery") + "</span>" +
+      (done ? "" : '<span class="ship-meter__bar"><span style="width:' + pct + '%"></span></span>') + "</div></div>";
   }
   function emptyCartHTML() {
     return '<div class="empty"><div class="empty__icon">' + icon("box", "i-28") + '</div><h3>Your cart is empty</h3><p class="muted">Browse the shop and add something you love.</p><a href="shop.html" class="btn btn--primary">Start shopping</a></div>';
@@ -1147,11 +1151,11 @@
   }
   function widgetHTML(p) {
     if (isVariable(p)) {
-      return '<a class="pw pw--go" href="product.html?id=' + p.id + '" aria-label="Choose options for ' + esc(p.name) + '">' + icon("right", "i-24") + '<span class="pw__label">Choose options</span></a>';
+      return '<a class="pw pw--go" href="product.html?id=' + p.id + '" aria-label="Choose options for ' + esc(p.name) + '">' + '<span class="pw__label">Choose options</span></a>';
     }
     var q = simpleQty(p.id);
     return '<span class="pw" data-pw="' + p.id + '">' +
-      '<button type="button" class="pw__add" data-pw-add aria-label="Add ' + esc(p.name) + ' to cart"' + (q ? " hidden" : "") + ">" + icon("plus", "i-24") + '<span class="pw__label">Add to cart</span></button>' +
+      '<button type="button" class="pw__add" data-pw-add aria-label="Add ' + esc(p.name) + ' to cart"' + (q ? " hidden" : "") + ">" + icon("plus", "i-16") + '<span class="pw__label">Add</span></button>' +
       '<span class="pw__counter" data-pw-counter' + (q ? "" : " hidden") + ">" +
       '<button type="button" class="pw__dec" data-pw-dec data-icon="' + (q > 1 ? "minus" : "trash") + '" aria-label="Remove one">' + icon(q > 1 ? "minus" : "trash", "i-18") + "</button>" +
       '<span class="pw__qty" data-pw-qty aria-live="polite">' + (q || 1) + "</span>" +
@@ -1164,10 +1168,11 @@
       '<a href="product.html?id=' + p.id + '" class="pcard__img" tabindex="-1" aria-hidden="true">' + ph(false, { ar: "1 / 1" }) + "</a>" +
       '<button type="button" class="pcard__fav card__fav" data-fav="' + p.id + '" aria-label="Save ' + esc(p.name) + '">' + icon("heart", "i-18") + "</button>" +
       (p.badge ? '<span class="pcard__badge pill ' + badgeCls + " callout callout--" + String(p.badge).toLowerCase().replace(/[^a-z]+/g, "") + '">' + p.badge + "</span>" : "") +
-      widgetHTML(p) + "</div>" +
+      "</div>" +
       '<div class="pcard__body">' + priceHTML(p) +
       '<a class="pcard__name" href="product.html?id=' + p.id + '">' + esc(p.name) + "</a>" +
-      '<span class="pcard__meta">' + (isVariable(p) ? (p.sizes ? p.sizes.length + " options" : p.colors.length + " colours") : catName(p.cat)) + "</span></div></article>";
+      '<span class="pcard__meta">' + (isVariable(p) ? (p.sizes ? p.sizes.length + " options" : p.colors.length + " colours") : catName(p.cat)) + "</span>" +
+      widgetHTML(p) + "</div></article>";
   }
   // Repaint every simple-product widget from the cart (no animation).
   function paintWidgets() {
@@ -1182,28 +1187,6 @@
       }
     });
   }
-  // A brand-coloured dot arcs from the button into the header cart, then the badge bumps.
-  function flyToCart(fromEl, done) {
-    var cart = $$('[data-open="cart"]').filter(function (b) { return b.offsetParent; })[0];
-    if (!cart || !fromEl || !fromEl.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) { if (done) done(); return; }
-    var a = fromEl.getBoundingClientRect(), b = cart.getBoundingClientRect();
-    var sx = a.left + a.width / 2, sy = a.top + a.height / 2, ex = b.left + b.width / 2, ey = b.top + b.height / 2;
-    var dot = document.createElement("div");
-    dot.className = "fly-dot";
-    dot.style.left = sx + "px"; dot.style.top = sy + "px";
-    document.body.appendChild(dot);
-    var midX = (ex - sx) / 2, midY = Math.min(sy, ey) - 90 - sy;
-    var anim = dot.animate([
-      { transform: "translate(-50%,-50%) translate(0,0) scale(1)", offset: 0 },
-      { transform: "translate(-50%,-50%) translate(" + midX + "px," + midY + "px) scale(1.35)", borderRadius: "60% 40% 55% 45%", offset: .5 },
-      { transform: "translate(-50%,-50%) translate(" + (ex - sx) + "px," + (ey - sy) + "px) scale(.35)", opacity: .5, offset: 1 }
-    ], { duration: 750, easing: "cubic-bezier(.5,0,.35,1)" });
-    anim.onfinish = function () {
-      dot.parentNode.removeChild(dot);
-      cart.classList.toggle("cart-bump", false); void cart.offsetWidth; cart.classList.add("cart-bump");
-      if (done) done();
-    };
-  }
   function initWidgets() {
     document.addEventListener("click", function (e) {
       var add = e.target.closest("[data-pw-add]"), inc = e.target.closest("[data-pw-inc]"), dec = e.target.closest("[data-pw-dec]");
@@ -1214,8 +1197,7 @@
         var counter = $("[data-pw-counter]", w);
         add.hidden = true; counter.hidden = false;
         $("[data-pw-qty]", w).textContent = 1;
-        counter.classList.toggle("is-pop", false); void counter.offsetWidth; counter.classList.add("is-pop");
-        flyToCart(counter, function () { addToCart(id, 1, "", true); });
+        addToCart(id, 1, "", true);
         return;
       }
       var i = simpleLineIndex(id);
@@ -1984,30 +1966,7 @@
     var qtyEl = $("[data-p-qty]");
     $("[data-p-dec]").addEventListener("click", function () { qty = Math.max(1, qty - 1); qtyEl.textContent = qty; });
     $("[data-p-inc]").addEventListener("click", function () { qty++; qtyEl.textContent = qty; });
-    // Desktop: compact sticky header (photo, name, price, Add to cart) once the main Add to cart scrolls away
-    document.body.insertAdjacentHTML("beforeend",
-      '<div class="pdp-bar" aria-hidden="true"><div class="container pdp-bar__in">' +
-      '<span class="pdp-bar__img">' + (p.img ? '<img src="' + esc(p.img) + '" alt="">' : "") + "</span>" +
-      '<div class="pdp-bar__text"><b>' + esc(p.name) + '</b><span>' + money(p.price) + "</span></div>" +
-      '<button type="button" class="pdp-bar__top" data-pdp-top aria-label="Back to product">' + icon("down", "i-18") + "</button>" +
-      '<button class="btn btn--primary pdp-bar__add" data-p-add tabindex="-1">' + icon("plus", "i-18") + "Add to cart</button></div></div>");
-    var pbar = $(".pdp-bar");
-    $("[data-pdp-top]", pbar).addEventListener("click", function () { scrollTo({ top: 0, behavior: "smooth" }); });
-    // dock it right under whatever part of the header is still stuck to the top
-    function dockBar() {
-      var stuck = 0;
-      $$(".header, .header__nav, .header__bar").forEach(function (el) { var r = el.getBoundingClientRect(); if (r.height && r.top <= 1 && r.bottom > stuck) stuck = r.bottom; });
-      pbar.style.top = Math.max(0, Math.round(stuck)) + "px";
-      document.documentElement.style.setProperty("--pdp-bar-bottom", (Math.round(stuck) + pbar.offsetHeight) + "px");
-    }
-    var dockRaf; addEventListener("scroll", function () { cancelAnimationFrame(dockRaf); dockRaf = requestAnimationFrame(dockBar); }, { passive: true }); addEventListener("resize", dockBar);
-    if ("IntersectionObserver" in window) new IntersectionObserver(function (en) {
-      var on = !en[0].isIntersecting && en[0].boundingClientRect.top < 0;
-      dockBar();
-      pbar.classList.toggle("is-on", on); pbar.setAttribute("aria-hidden", !on);
-      document.body.classList.toggle("pdp-bar-on", on);
-      $$("button", pbar).forEach(function (b) { b.tabIndex = on ? 0 : -1; });
-    }).observe($(".pdp__buy"));
+    // Basic template: no floating product bar (the page keeps its own Add to cart).
     $$("[data-p-add]").forEach(function (b) {
       b.addEventListener("click", function () { addToCart(p.id, qty, [sel.size, sel.color].filter(Boolean).join(" · ")); });
     });
@@ -2450,21 +2409,14 @@
     });
   };
 
-  // Thank-you receipt: the order summary feeds out of a printer slot in steps, lines inking in as they pass
+  // Thank-you summary: fill in brand and order time (no print animation in the basic template)
   function printReceipt(o) {
     var feed = $("[data-receipt]");
     if (!feed) return;
     var d = o && o.placedAt ? new Date(o.placedAt) : new Date();
     $$("[data-receipt-brand]").forEach(function (el) { el.textContent = CONFIG.brand; });
     $("[data-receipt-time]").textContent = d.toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" }) + " · " + d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
-    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) { feed.classList.add("is-printed"); return; }
-    $$(".receipt > *", feed).forEach(function (k, i) { k.style.setProperty("--ri", i); });
-    var paper = $(".receipt", feed);
-    paper.addEventListener("animationend", function (e) {
-      if (e.target !== paper || e.animationName !== "receiptPrint") return;
-      feed.classList.toggle("is-printing", false); feed.classList.add("is-printed");
-    });
-    feed.classList.add("is-printing");
+    feed.classList.add("is-printed");
   }
 
   Pages.thankyou = function () {

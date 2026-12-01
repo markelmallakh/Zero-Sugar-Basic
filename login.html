@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Log in — Zero Sugar</title>
   <meta name="description" content="Zero Sugar by Ketonista makes low-carb, keto, sugar-free and gluten-free food and drinks in Cairo: high-protein skinny subs, hot chocolates, iced lattes and…">
-  <meta name="theme-color" content="#D6336C">
+  <meta name="theme-color" content="#111111">
   <link rel="icon" href="assets/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Black+Han+Sans&family=Cairo:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
   <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/styles.css">
   <script defer src="assets/store.js"></script>
@@ -26,7 +26,7 @@
       <h1 class="otp-card__title">Log in</h1>
       <p class="muted otp-card__lead">No password to remember: we'll text you a one-time code.</p>
       <div class="otp-step" data-otp-step="phone">
-        <label class="field"><span class="field__label">Mobile number</span><div class="otp-phone"><span class="otp-phone__code">🇪🇬 +20</span><input type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10 1234 5678" data-otp-phone required aria-label="Mobile number"></div></label>
+        <label class="field"><span class="field__label">Mobile number</span><div class="otp-phone"><span class="otp-phone__code">🇪🇬 +20<span data-i="down" class="i-16 otp-phone__chev"></span></span><input type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10 1234 5678" data-otp-phone required aria-label="Mobile number"></div></label>
         <p class="otp-error" data-otp-error hidden></p>
         <button type="button" class="btn btn--primary btn--lg btn--block" data-otp-send>Send verification code</button>
       </div>
@@ -44,9 +44,9 @@
     <aside class="otp-promo">
       <h2>New to <span class="ab-sticker ab-sticker--pink">Zero Sugar</span>?</h2>
       <ul class="otp-perks">
-        <li><span class="ab-sticker ab-sticker--teal">Points</span>Earn on every order and redeem them into wallet credit.</li>
-        <li><span class="ab-sticker ab-sticker--cream">Faster</span>Saved addresses and one-tap reorders at checkout.</li>
-        <li><span class="ab-sticker ab-sticker--green">Track</span>Follow every order from our kitchen to your door.</li>
+        <li><span class="otp-perk__ico"><span data-i="line-points" class="i-20"></span></span><span><b>Earn points</b><small>On every order, then turn them into wallet credit.</small></span></li>
+        <li><span class="otp-perk__ico"><span data-i="instant" class="i-20"></span></span><span><b>Check out faster</b><small>Saved addresses and one-tap reorders.</small></span></li>
+        <li><span class="otp-perk__ico"><span data-i="line-pin" class="i-20"></span></span><span><b>Track your order</b><small>Follow it from our kitchen to your door.</small></span></li>
       </ul>
       <a class="btn btn--lg otp-promo__btn" href="register.html">Create an account</a>
     </aside>

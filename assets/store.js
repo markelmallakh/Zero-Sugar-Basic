@@ -3271,15 +3271,13 @@ window.OB_STORE = {
     }
   ],
   "banners": [
-    "images/banners/banner-1.webp",
-    "images/banners/banner-2.webp",
-    "images/banners/banner-3.jpg",
-    "images/banners/banner-4.jpg",
     "images/banners/banner-5.webp",
+    "images/banners/banner-9.jpg",
     "images/banners/banner-6.jpg",
+    "images/banners/banner-3.jpg",
     "images/banners/banner-7.jpg",
-    "images/banners/banner-8.jpg",
-    "images/banners/banner-9.jpg"
+    "images/banners/banner-4.jpg",
+    "images/banners/banner-8.jpg"
   ],
   "brandImages": [
     "images/brand/brand-1.jpg",
@@ -3482,18 +3480,7 @@ window.OB_STORE = {
       ]
     }
   },
-  "bannerInfo": [
-    {
-      "src": "images/banners/banner-1.webp",
-      "art": true,
-      "link": "shop.html?cat=offers"
-    },
-    {
-      "src": "images/banners/banner-2.webp",
-      "art": true,
-      "link": "shop.html?cat=drinks"
-    }
-  ],
+  "bannerInfo": [],
   "pageImages": {
     "contact": "images/banners/page-contact.webp",
     "aboutProduct": "images/brand/story-2.webp",
