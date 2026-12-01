@@ -5082,3 +5082,13 @@ html:not(#_) body .home-branches__head { justify-content: center; text-align: ce
 html:not(#_) body .home-branches__head > div { width: 100%; }
 html:not(#_) body .home-branches__head .eyebrow { display: inline-block; }
 .home-branches__cta { margin-top: 32px; }
+
+/* Split hero: tighter text padding — main banner text sits lower-left, side tiles closer to the corner */
+@media (min-width: 768px) {
+  html:not(#_) body .hero-split .ov-slide { padding: 0 36px 64px !important; align-items: flex-end !important; }
+  html:not(#_) body .hero-split .promo-tile__body { padding: 20px !important; }
+}
+@media (max-width: 767px) {
+  html:not(#_) body .hero-split .ov-slide { padding-left: 20px !important; padding-right: 20px !important; }
+  html:not(#_) body .hero-split .promo-tile__body { padding: 16px !important; }
+}

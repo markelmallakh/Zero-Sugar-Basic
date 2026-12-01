@@ -26,7 +26,7 @@
   };
 
   // Basic — neutral free template: no brand colours, fonts, stickers or customise panel
-  var DEFAULT = {"preset": "brand", "brand": "#D6336C", "accent": "#1E3A78", "mode": "light", "radius": "soft", "fontEn": "inter", "fontAr": "plex", "fontEyebrow": "body", "nav": "classic", "hero": "split", "card": "classic", "filters": "sidebar", "cats": "grid", "about": "basic", "nutrition": "label", "dots": "pill", "flash": "off", "overlay": "off", "stickers": "off", "claims": "off", "panel": "off", "floaties": "off", "promos": "off", "features": "on", "story": "off", "brandicons": "off"};
+  var DEFAULT = {"preset": "brand", "brand": "#D6336C", "accent": "#1E3A78", "mode": "light", "radius": "soft", "fontEn": "inter", "fontAr": "plex", "fontEyebrow": "body", "nav": "classic", "hero": "split", "card": "classic", "filters": "sidebar", "cats": "grid", "about": "basic", "nutrition": "label", "dots": "pill", "flash": "off", "overlay": "off", "stickers": "off", "claims": "off", "panel": "off", "floaties": "off", "promos": "off", "features": "off", "story": "off", "brandicons": "off"};
   var LAYOUTS = {
     nav:     [["classic", "Classic"], ["mega", "All-products menu"], ["inline", "Inline categories"], ["centered", "Centered logo"]],
     hero:    [["full", "Full width"], ["peek", "Center + peek"], ["product", "3D product"], ["split", "Banner + 2 side"], ["stacked", "Full + 2 below"], ["pop", "Brand pop"]],
