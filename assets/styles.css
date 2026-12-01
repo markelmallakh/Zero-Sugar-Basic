@@ -5037,3 +5037,48 @@ html:not(#_) body .tcar .tcar__card.tcar__card { transition: transform .5s cubic
 
 /* Cart buttons: every part of the bag icon (body + handle) in white */
 html:not(#_) body :is(.header__actions .cartbtn, .cart-dock) svg :is(path, rect, circle, ellipse) { stroke: currentColor !important; fill: none !important; }
+
+/* Home: simple About us section — photo + short story, three numbers, link to the About page */
+.home-about { padding: 88px 0; background: color-mix(in srgb, var(--brand) 6%, #fff); }
+.home-about__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.home-about__media { margin: 0; aspect-ratio: 4 / 3; border-radius: 20px; overflow: hidden; }
+.home-about__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.home-about__copy h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -.015em; margin: 10px 0 0; }
+.home-about__copy p { margin: 16px 0 0; color: var(--ink-2, var(--muted)); line-height: 1.65; max-width: 32em; }
+.home-about__stats { display: flex; gap: 32px; margin: 28px 0 30px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.home-about__stats div { display: grid; gap: 2px; }
+.home-about__stats dt { font-size: 28px; font-weight: 700; letter-spacing: -.02em; color: #1E3A78; }
+.home-about__stats dd { margin: 0; font-size: 13px; color: var(--muted); }
+html:not(#_) body .home-about .btn { gap: 8px; }
+@media (max-width: 1023px) { .home-about { padding: 64px 0; } .home-about__inner { grid-template-columns: 1fr; gap: 32px; } }
+@media (max-width: 639px) { .home-about { padding: 48px 0; } .home-about__stats { gap: 20px; } .home-about__stats dt { font-size: 22px; } .home-about .btn { width: 100%; justify-content: center; } }
+
+/* Home: branches shortcut — three branch cards + link to the branches page */
+.home-branches { padding: 88px 0; }
+.home-branches__head { align-items: flex-end; }
+.home-branches__all { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 15px; color: var(--brand); }
+.home-branches__all:hover, .home-branch__link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.home-branches__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.home-branch { display: grid; grid-template-rows: auto 1fr auto; gap: 14px; padding: 24px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--paper); transition: border-color .2s; }
+.home-branch:hover { border-color: var(--brand); }
+.home-branch__ico { width: 44px; height: 44px; border-radius: var(--r); display: grid; place-items: center; background: color-mix(in srgb, var(--brand) 12%, #fff); color: var(--brand); }
+.home-branch__ico .i, .home-branch__ico svg { width: 22px !important; height: 22px !important; }
+.home-branch__body { display: grid; gap: 2px; align-content: start; }
+.home-branch__body b { font-size: 19px; font-weight: 700; color: var(--ink); }
+.home-branch__city { font-size: 13.5px; color: #1E3A78; font-weight: 600; }
+.home-branch__body p { margin: 8px 0 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
+.home-branch__link { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--brand); padding-top: 14px; border-top: 1px solid var(--line); }
+.home-branches__note { margin: 20px 0 0; font-size: 14px; color: var(--muted); text-align: center; }
+@media (max-width: 1023px) { .home-branches { padding: 64px 0; } .home-branches__grid { grid-template-columns: 1fr; } .home-branch { grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 16px; } .home-branch__link { grid-column: 1 / -1; } }
+@media (max-width: 639px) { .home-branches { padding: 48px 0; } .home-branches__head { flex-direction: column; align-items: flex-start; gap: 8px; } }
+
+/* Branches shortcut: no per-card link, one centred outline CTA under the cards */
+.home-branch { grid-template-rows: auto 1fr; }
+.home-branches__cta { display: flex; justify-content: center; margin-top: 28px; }
+@media (max-width: 639px) { .home-branches__cta .btn { width: 100%; justify-content: center; } }
+
+/* Branches shortcut: centred heading */
+html:not(#_) body .home-branches__head { justify-content: center; text-align: center; }
+html:not(#_) body .home-branches__head > div { width: 100%; }
+html:not(#_) body .home-branches__head .eyebrow { display: inline-block; }
+.home-branches__cta { margin-top: 32px; }

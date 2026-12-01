@@ -828,7 +828,7 @@
       col("Shop", [["shop.html","All products"],["shop.html?cat=bakery","Bakery"],["shop.html?cat=meals","Meals"],["shop.html?cat=cakes","Cakes"],["shop.html?cat=desserts","Desserts"]]) +
       col("Account", [["my-account.html", "My account"], ["my-account-orders.html", "Orders"], ["my-account-wallet.html", "Wallet"], ["my-account-points.html", "Loyalty points"]]) +
       col("Help", [["faqs.html", "FAQs"], ["contact.html", "Contact us"], ["branches.html", "Branches"], ["returns.html", "Return policy"], ["terms.html", "Terms & conditions"], ["privacy.html", "Privacy policy"]]) +
-      '</div><div class="footer__bottom"><span>© 2026 ' + CONFIG.brand + '. All rights reserved.</span><span class="pay-logos"><span>VISA</span><span>MC</span><span>MEEZA</span><span>COD</span></span><span class="footer__credit">Web design &amp; development by <b>MitchDesigns</b></span></div></div>' +
+      '</div><div class="footer__bottom"><span>© 2026 ' + CONFIG.brand + '. All rights reserved.</span><span class="pay-logos"><span>VISA</span><span>MC</span><span>MEEZA</span></span><span class="footer__credit">Web design &amp; development by <b>MitchDesigns</b></span></div></div>' +
       "</footer>";
   }
   function renderOverlays() {
