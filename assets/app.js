@@ -2562,7 +2562,7 @@
     ["addresses", "my-account-addresses.html", "Addresses", "pin"],
     ["favorites", "my-account-favorites.html", "Favourites", "fav"],
     ["wallet", "my-account-wallet.html", "Wallet", "wallet"],
-    ["points", "my-account-points.html", "Loyalty points", "coins"],
+    ["points", "my-account-points.html", "Points", "coins"],
     ["vouchers", "my-account-vouchers.html", "Vouchers", "ticket"],
     ["profile", "my-account-profile.html", "Profile & security", "profile"]
   ];

@@ -4999,3 +4999,41 @@ html:not(#_) body .otp-perk__ico .i, html:not(#_) body .otp-perk__ico svg { widt
 html:not(#_) body .otp-phone__code { gap: 6px; cursor: pointer; }
 html:not(#_) body .otp-phone__chev { color: var(--muted); margin-left: 2px; }
 html:not(#_) body .acct__nav .i svg .t { display: none; }
+
+/* Reviews carousel: keep the centring/slide transform (the flat rule above removed it), no tilt or shadow */
+html:not(#_) body .tcar .tcar__card.tcar__card { transform: translate(-50%, -50%) translateX(calc(var(--x, 0) * var(--w))) scale(var(--s, 1)) !important; --r: 0deg; box-shadow: none !important; }
+html:not(#_) body .tcar .tcar__card.tcar__card[data-o="0"] { --s: 1; }
+@media (max-width: 1023px) {
+  html:not(#_) body .tcar .tcar__card.tcar__card { --w: min(440px, 84vw); }
+  html:not(#_) body .tcar .tcar__card.tcar__card[data-o="1"], html:not(#_) body .tcar .tcar__card.tcar__card[data-o="-1"],
+  html:not(#_) body .tcar .tcar__card.tcar__card[data-o="2"], html:not(#_) body .tcar .tcar__card.tcar__card[data-o="-2"] { --op: 0; pointer-events: none; }
+}
+
+/* Reviews: equal cards side by side with a small gap (three across on desktop), no overlap or scaling */
+html:not(#_) body .tcar .tcar__card.tcar__card { --gap: 16px; --w: calc((min(100vw - 2 * var(--gutter, 20px), var(--container, 1280px) - 80px) - 2 * var(--gap)) / 3);
+  top: 0; transform: translateX(calc(-50% + var(--o, 0) * (var(--w) + var(--gap)))) !important; --s: 1; opacity: var(--op, 1); }
+html:not(#_) body .tcar .tcar__card.tcar__card[data-o="0"]  { --o: 0;  --op: 1; }
+html:not(#_) body .tcar .tcar__card.tcar__card[data-o="1"]  { --o: 1;  --op: 1; }
+html:not(#_) body .tcar .tcar__card.tcar__card[data-o="-1"] { --o: -1; --op: 1; }
+html:not(#_) body .tcar .tcar__card.tcar__card[data-o="2"]  { --o: 2;  --op: 0; pointer-events: none; }
+html:not(#_) body .tcar .tcar__card.tcar__card[data-o="-2"] { --o: -2; --op: 0; pointer-events: none; }
+html:not(#_) body .tcar .tcar__card.tcar__card[data-o="3"], html:not(#_) body .tcar .tcar__card.tcar__card[data-o="-3"] { --o: 0; --op: 0; pointer-events: none; }
+html:not(#_) body .tcar .tcar__card.tcar__card[data-o="1"], html:not(#_) body .tcar .tcar__card.tcar__card[data-o="-1"] { cursor: pointer; }
+html:not(#_) body .tcar .tcar__card.tcar__card { padding: 26px 26px 24px; border-radius: var(--r-lg); }
+@media (max-width: 1023px) {
+  html:not(#_) body .tcar .tcar__card.tcar__card { --w: calc((100vw - 2 * var(--gutter, 20px) - var(--gap)) / 2); }
+  html:not(#_) body .tcar .tcar__card.tcar__card[data-o="0"]  { --o: -.5; }
+  html:not(#_) body .tcar .tcar__card.tcar__card[data-o="1"]  { --o: .5; --op: 1; pointer-events: auto; }
+  html:not(#_) body .tcar .tcar__card.tcar__card[data-o="-1"] { --op: 0; pointer-events: none; }
+}
+@media (max-width: 639px) {
+  html:not(#_) body .tcar .tcar__card.tcar__card { --w: calc(100vw - 2 * var(--gutter, 20px)); }
+  html:not(#_) body .tcar .tcar__card.tcar__card[data-o="0"] { --o: 0; }
+  html:not(#_) body .tcar .tcar__card.tcar__card[data-o="1"] { --o: 1; --op: 0; pointer-events: none; }
+}
+/* Reviews: smooth sideways slide when the cards move */
+html:not(#_) body .tcar .tcar__card.tcar__card { transition: transform .5s cubic-bezier(.25, .8, .25, 1), opacity .35s ease !important; }
+@media (prefers-reduced-motion: reduce) { html:not(#_) body .tcar .tcar__card.tcar__card { transition: none !important; } }
+
+/* Cart buttons: every part of the bag icon (body + handle) in white */
+html:not(#_) body :is(.header__actions .cartbtn, .cart-dock) svg :is(path, rect, circle, ellipse) { stroke: currentColor !important; fill: none !important; }
