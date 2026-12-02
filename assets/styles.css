@@ -5123,3 +5123,16 @@ html:not(#_) body .acct__title h1 { font-size: clamp(28px, 2.6vw, 36px); line-he
 /* Dashboard numbers: bolder */
 html:not(#_) body .aorder__text b { font-weight: 700; font-size: 20px; letter-spacing: -.01em; }
 html:not(#_) body :is(.mcard__pts b, [data-points-amt], [data-wallet-amt]) { font-weight: 700 !important; letter-spacing: -.02em; }
+
+/* Tier badges: flat soft colour per tier, no metallic gradient or shine */
+html:not(#_) body .tier-badge { box-shadow: none !important; overflow: visible; }
+html:not(#_) body .tier-badge::after { display: none !important; }
+html:not(#_) body .tier-badge .i { background: #fff; }
+html:not(#_) body .tier-badge--bronze   { background: #FBE9DA !important; color: #8A4B1E !important; }
+html:not(#_) body .tier-badge--bronze .i { color: #B4703A !important; }
+html:not(#_) body .tier-badge--silver   { background: #EEF0F3 !important; color: #3B4352 !important; }
+html:not(#_) body .tier-badge--silver .i { color: #7D8799 !important; }
+html:not(#_) body .tier-badge--gold     { background: #FEF3C7 !important; color: #8A5A00 !important; }
+html:not(#_) body .tier-badge--gold .i  { color: #D99A00 !important; }
+html:not(#_) body .tier-badge--platinum { background: #E8ECFA !important; color: #2E3A66 !important; }
+html:not(#_) body .tier-badge--platinum .i { color: #5A6FB0 !important; }
