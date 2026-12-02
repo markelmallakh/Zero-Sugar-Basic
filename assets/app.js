@@ -2598,7 +2598,7 @@
     on("points", paintTier);
 
   }
-  var ACCT_EYEBROW = { dashboard: "Welcome back", orders: "Your treats", order: "Order details", addresses: "Deliver to", favorites: "Saved for later", wallet: "Your balance", points: "Zero Sugar Club", vouchers: "Save more", profile: "Your details" };
+  var ACCT_EYEBROW = { dashboard: "Hello", orders: "Your treats", order: "Order details", addresses: "Deliver to", favorites: "Saved for later", wallet: "Your balance", points: "Zero Sugar Club", vouchers: "Save more", profile: "Your details" };
   // Tiers follow the points a shopper has earned, so redeeming never drops them a tier
   function lifetimePts() { return Math.max(Store.points(), load("points-life", CONFIG.pointsStart)); }
   function tierOf(pts) {
@@ -2744,7 +2744,7 @@
       if (active && card) {
         card.href = "my-account-order.html?id=" + active.id;
         card.setAttribute("aria-label", "Order #" + active.id + ", " + active.status);
-        card.innerHTML = '<span class="aorder__icon">' + icon(["box", "box", "truck", "home"][active.step] || "truck", "i-24") + '</span><span class="aorder__text"><b>Order #' + active.id + "</b><small>" + active.date + '</small></span><span class="aorder__sticker">' + esc(active.status) + '</span><span class="w-go" data-i="right"></span>';
+        card.innerHTML = '<span class="aorder__icon">' + icon(["box", "box", "truck", "home"][active.step] || "truck", "i-24") + '</span><span class="aorder__text"><span class="aorder__sticker">' + esc(active.status) + '</span><b>Order #' + active.id + "</b><small>" + active.date + '</small></span><span class="w-go" data-i="right"></span>';
         card.hidden = false;
         hydrateIcons(card);
       }
@@ -2899,7 +2899,7 @@
         $$("[data-v-n]").forEach(function (el) { el.textContent = all.filter(function (v) { return el.dataset.vN === "used" ? v.used : !v.used; }).length; });
         $$("[data-side-vouchers], [data-vouchers-count]").forEach(function (el) { el.textContent = activeVouchers(); });
         $("[data-vouchers]").innerHTML = l.length ? l.map(function (v, i) {
-          return '<div class="voucher voucher--' + (i % 4) + (v.used ? " is-used" : "") + (v.fresh ? " is-new" : "") + '" data-v="' + v.code + '"><div class="voucher__amt"><small>' + CONFIG.currency + "</small><b>" + v.value + '</b><small>credit</small></div><div class="voucher__body"><b class="voucher__title">' + esc(v.title) + '</b><span class="voucher__until">' + icon("clock", "i-16") + (v.used ? "Applied or expired" : "Valid until " + v.until) + '</span><div class="voucher__row"><span class="voucher__code">' + v.code + "</span>" + (v.used ? "" : '<button type="button" class="btn btn--sm voucher__apply" data-apply="' + v.code + '">Apply</button>') + "</div></div></div>";
+          return '<div class="vchip' + (v.used ? " is-used" : "") + (v.fresh ? " is-new" : "") + '" data-v="' + v.code + '">' + '<div class="vchip__main"><div class="vchip__top"><b class="vchip__name">' + esc(v.title) + '</b><span class="vchip__value">' + CONFIG.currency + ' ' + v.value + '</span></div>' + '<span class="vchip__until">' + (v.used ? "Applied or expired" : "Valid until " + v.until) + '</span></div>' + (v.used ? '<span class="vchip__done">Used</span>' : '<button type="button" class="btn btn--sm vchip__apply" data-apply="' + v.code + '">Apply</button>') + '</div>';
         }).join("") : '<div class="empty panel" style="grid-column:1/-1"><div class="empty__icon">' + icon("ticket", "i-28") + '</div><h3>Nothing here</h3><p class="muted">' + (vf === "used" ? "Vouchers you apply or that expire show up here." : "Add a voucher code to save it to your account.") + "</p></div>";
       }
       vtabs.addEventListener("click", function (e) { var b = e.target.closest("[data-f]"); if (!b) return; vf = b.dataset.f; $$("[data-f]", vtabs).forEach(function (x) { x.classList.toggle("is-active", x === b); }); paint(); });
@@ -2938,7 +2938,7 @@
           mine.unshift(code); persist("added-vouchers", mine);
           vf = "active"; $$("[data-f]", vtabs).forEach(function (x) { x.classList.toggle("is-active", x.dataset.f === "active"); });
           paint(); toast("Voucher " + code + " added");
-          var first = $("[data-vouchers] .voucher"); if (first) { var r = first.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + 20); }
+          var first = $("[data-vouchers] .vchip"); if (first) { var r = first.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + 20); }
         });
       });
     },
